@@ -1,0 +1,58 @@
+[
+ {
+  "key": "howard2024_jama",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1001%2Fjama.2024.16386%22&resultType=core&format=json&pageSize=3",
+  "bytes": 3197,
+  "sha256": "154bd2839141aeeb5f9e8b5f89e3cba08e460c72a45f2b74900803b88e7afd69",
+  "retrieved_utc": "2026-12-06T11:31:50.972196Z",
+  "hits": 1
+ },
+ {
+  "key": "khatana2022_circ",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1161%2FCIRCULATIONAHA.122.060746%22&resultType=core&format=json&pageSize=3",
+  "bytes": 8363,
+  "sha256": "f47b1c22b58f0fea09dd5b0bdb58a3a20a16f2e0b8e3f9ef0d3c4570243bbfbb",
+  "retrieved_utc": "2026-12-06T11:32:12.628293Z",
+  "hits": 1
+ },
+ {
+  "key": "anderson_bell2011_ehp",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1289%2Fehp.1002313%22&resultType=core&format=json&pageSize=3",
+  "bytes": 5578,
+  "sha256": "e8d8185a5ff3131ef9c1bd0f7615e80a79ffbbd39aca591368c9a4627d7c4c0d",
+  "retrieved_utc": "2026-12-06T11:32:13.321135Z",
+  "hits": 1
+ },
+ {
+  "key": "anderson_bell2009_epi",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Weather-related+mortality%3A+how+heat%2C+cold%2C+and+heat+waves+affect+mortality+in+the+United+States%22&resultType=core&format=json&pageSize=3",
+  "bytes": 6747,
+  "sha256": "53099bc3661e06d2f00550d8476758545bd73fa6732b3b94a60d7b1ad36868f5",
+  "retrieved_utc": "2026-12-06T11:32:13.998527Z",
+  "hits": 1
+ },
+ {
+  "key": "weinberger2020_ee",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Estimating+the+number+of+excess+deaths+attributable+to+heat+in+297+United+States+counties%22&resultType=core&format=json&pageSize=3",
+  "bytes": 5499,
+  "sha256": "84f00e5b3cb65cf296973edb92971415fd777a77686c8d7599976379330d1cbc",
+  "retrieved_utc": "2026-12-06T11:32:18.085844Z",
+  "hits": 1
+ },
+ {
+  "key": "gasparrini2015_lancet",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2FS0140-6736%2814%2962114-0%22&resultType=core&format=json&pageSize=3",
+  "bytes": 13750,
+  "sha256": "528a89b195ceb2252a885a8f3a95314108626e4a5dc4cc1b8a8a2c2588c8de5b",
+  "retrieved_utc": "2026-12-06T11:32:22.559358Z",
+  "hits": 1
+ },
+ {
+  "key": "vaidyanathan2020_mmwr",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.15585%2Fmmwr.mm6924a1%22&resultType=core&format=json&pageSize=3",
+  "bytes": 7182,
+  "sha256": "f8f8cc807b1e03b69c5b8e19012ee0922e6dbbf8e81934c21b5d8cecf6e09472",
+  "retrieved_utc": "2026-12-06T11:32:30.429538Z",
+  "hits": 1
+ }
+]

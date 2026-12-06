@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+statsmodels
+patsy
+xarray
+netCDF4
+geopandas
+shapely
+playwright
+matplotlib

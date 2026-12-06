@@ -1,0 +1,13 @@
+{
+ "criteria": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true,
+  "F5": true,
+  "F6": true,
+  "F7": false,
+  "F8": true
+ },
+ "verdict": "GO"
+}

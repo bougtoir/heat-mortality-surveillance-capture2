@@ -1,0 +1,19 @@
+{
+ "n_counties": 3108,
+ "counties_without_cell_centre": 3,
+ "cells_used": 472134,
+ "states": 49,
+ "counties_missing_pop": 0,
+ "weeks_per_year": {
+  "2017": 52,
+  "2018": 52,
+  "2019": 52,
+  "2020": 53,
+  "2021": 52,
+  "2022": 52,
+  "2023": 52,
+  "2024": 52
+ },
+ "county_shapefile_sha256": "aaa866af327754e1b80aa87bfb97b04a7209f4f871075aef84affb8f0b3afe67",
+ "county_shapefile_path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/geo/cb_2018_us_county_500k.zip"
+}

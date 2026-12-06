@@ -1,0 +1,15 @@
+data/raw/gridmet/*.nc
+data/raw/gridmet/*.part
+data/raw/nchs/*.zip
+data/processed/*.parquet
+docs/_WORKING_NOTES.md
+__pycache__/
+output/cache/
+
+# Raw downloads stay local (ledgers in data/metadata hold URL, query, UTC time, size, SHA-256)
+data/raw/**
+!data/raw/*/
+!data/raw/**/*manifest*.json
+!data/raw/source_pages/wonder_D176_form_dump.json
+output/_released/
+data/processed/state_day_tmean.csv

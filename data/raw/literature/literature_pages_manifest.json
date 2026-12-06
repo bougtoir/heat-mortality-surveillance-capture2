@@ -1,0 +1,20 @@
+[
+ {
+  "key": "vaidyanathan2020_mmwr",
+  "url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6924a1.htm",
+  "final_url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6924a1.htm",
+  "status": 200,
+  "bytes": 186342,
+  "sha256": "ea00dbfdb251f8dc27417fcafaf0f0fe39ce39add872314dbee42d5ccc491df1",
+  "retrieved_utc": "2026-12-06T11:27:56+00:00"
+ },
+ {
+  "key": "howard2024_jama",
+  "url": "https://doi.org/10.1001/jama.2024.16386",
+  "final_url": "https://jamanetwork.com/journals/jama/fullarticle/2822854",
+  "status": 403,
+  "bytes": 44846,
+  "sha256": "dfb6089541a333b7a60d43cab39bf3ec75ec945e6b37175a27362f5cdf39222c",
+  "retrieved_utc": "2026-12-06T11:28:01+00:00"
+ }
+]

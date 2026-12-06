@@ -1,0 +1,74 @@
+{
+ "files": [
+  {
+   "name": "mort2018us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2018us.zip",
+   "path": "data/raw/nchs/mort2018us.zip",
+   "last_modified": "Thu, 16 Jan 2020 14:14:49 GMT",
+   "bytes": 101992072,
+   "sha256": "4e2f1ec5ed3c250467f2ef4262313adc9e876c3ed832e7b3eea2fcb0b1b0b810",
+   "retrieved_utc": "2026-12-06T11:35:24Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2019us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2019us.zip",
+   "path": "data/raw/nchs/mort2019us.zip",
+   "last_modified": "Fri, 05 Mar 2021 15:06:07 GMT",
+   "bytes": 103305318,
+   "sha256": "203c44fda33494aea3428da647b95f1d799f681aeaf2640cf88ed82ddbacfe7c",
+   "retrieved_utc": "2026-12-06T11:35:34Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2020us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2020us.zip",
+   "path": "data/raw/nchs/mort2020us.zip",
+   "last_modified": "Thu, 06 Jan 2022 14:48:36 GMT",
+   "bytes": 158655586,
+   "sha256": "e9b0e551e6e5e47acd36f2df7ccbf686ae22db9e3d3aa03a0009dd5998d21bf4",
+   "retrieved_utc": "2026-12-06T11:35:48Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2021us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2021us.zip",
+   "path": "data/raw/nchs/mort2021us.zip",
+   "last_modified": "Fri, 15 Dec 2023 07:08:07 GMT",
+   "bytes": 164630586,
+   "sha256": "4666c46c615ef0926908f2f60593cec85faaea962bb1bc3030bbd211fded6550",
+   "retrieved_utc": "2026-12-06T11:36:05Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2022us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2022us.zip",
+   "path": "data/raw/nchs/mort2022us.zip",
+   "last_modified": "Thu, 21 Mar 2024 20:18:35 GMT",
+   "bytes": 165604319,
+   "sha256": "ed56fc2403746dcdff19e3d5e61ea43fa23ffb92c16de26f0d1e2fb5a8cea4d2",
+   "retrieved_utc": "2026-12-06T11:36:18Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2023us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2023us.zip",
+   "path": "data/raw/nchs/mort2023us.zip",
+   "last_modified": "Thu, 19 Dec 2024 02:13:06 GMT",
+   "bytes": 156822442,
+   "sha256": "d181d0e12fea6b2f7f3138f0426f829b890d6dc8d6626ff37a032ffc87fc932d",
+   "retrieved_utc": "2026-12-06T11:36:31Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  },
+  {
+   "name": "mort2024us.zip",
+   "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2024us.zip",
+   "path": "data/raw/nchs/mort2024us.zip",
+   "last_modified": "Thu, 29 Jan 2026 03:54:35 GMT",
+   "bytes": 149555529,
+   "sha256": "7f61a343a5c014d66cb028425cb2b849d96af9156abf0b6d054a7cb23ee630e2",
+   "retrieved_utc": "2026-12-06T11:36:45Z",
+   "use_conditions": "NCHS public-use file; public; NCHS data use agreement (no re-identification)"
+  }
+ ]
+}

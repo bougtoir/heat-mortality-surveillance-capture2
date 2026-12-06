@@ -1,0 +1,7474 @@
+{
+"action": "https://search.cdc.gov/search/",
+"els": [
+{
+"n": "query",
+"t": "text",
+"v": ""
+},
+{
+"n": "affiliate",
+"t": "hidden",
+"v": "cdc-main"
+},
+{
+"n": "sitelimit",
+"t": "hidden",
+"v": ""
+},
+{
+"n": "saved_id",
+"t": "hidden",
+"v": ""
+},
+{
+"n": "dataset_code",
+"t": "hidden",
+"v": "D176"
+},
+{
+"n": "dataset_label",
+"t": "hidden",
+"v": "Provisional Mortality Statistics, 2018 through Last Week"
+},
+{
+"n": "O_MMWR",
+"t": "hidden",
+"v": "false"
+},
+{
+"n": "O_PR",
+"t": "hidden",
+"v": "false"
+},
+{
+"n": "dataset_vintage",
+"t": "hidden",
+"v": "November 21, 2026 as of November 29, 2026"
+},
+{
+"n": "stage",
+"t": "hidden",
+"v": "request"
+},
+{
+"n": "O_javascript",
+"t": "hidden",
+"v": "on"
+},
+{
+"n": "M_1",
+"t": "hidden",
+"v": "D176.M1"
+},
+{
+"n": "M_2",
+"t": "hidden",
+"v": "D176.M2"
+},
+{
+"n": "M_3",
+"t": "hidden",
+"v": "D176.M3"
+},
+{
+"n": "O_aar",
+"t": "hidden",
+"v": "aar_none"
+},
+{
+"n": "tab-results",
+"t": "submit",
+"v": "Results"
+},
+{
+"n": "tab-map",
+"t": "submit",
+"v": "Map"
+},
+{
+"n": "tab-chart",
+"t": "submit",
+"v": "Chart"
+},
+{
+"n": "tab-about",
+"t": "submit",
+"v": "About"
+},
+{
+"n": "action-Save",
+"t": "submit",
+"v": "Save"
+},
+{
+"n": "action-Reset",
+"t": "submit",
+"v": "Reset"
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "B_1",
+"t": "select-one",
+"opts": [
+[
+"D176.V10-level1",
+"Residence Census Region (without Puerto Rico)",
+true
+],
+[
+"D176.V10-level2",
+"Residence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V27-level1",
+"Residence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level1",
+"Residence State (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level2",
+"Residence County (without Puerto Rico)",
+false
+],
+[
+"D176.V90-level1",
+"Residence States and Puerto Rico",
+false
+],
+[
+"D176.V90-level2",
+"Residence States and Puerto Rico County",
+false
+],
+[
+"D176.V19",
+"Residence 2013 Urbanization",
+false
+],
+[
+"D176.V11",
+"Residence 2006 Urbanization",
+false
+],
+[
+"D176.V18",
+"Residence 2023 Urbanization",
+false
+],
+[
+"D176.V80-level1",
+"Occurrence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V80-level2",
+"Occurrence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V77-level1",
+"Occurrence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level1",
+"Occurrence State (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level2",
+"Occurrence County (without Puerto Rico)",
+false
+],
+[
+"D176.V91-level1",
+"Occurrence States and Puerto Rico",
+false
+],
+[
+"D176.V91-level2",
+"Occurrence States and Puerto Rico County",
+false
+],
+[
+"D176.V89",
+"Occurrence 2013 Urbanization",
+false
+],
+[
+"D176.V81",
+"Occurrence 2006 Urbanization",
+false
+],
+[
+"D176.V82",
+"Occurrence 2023 Urbanization",
+false
+],
+[
+"D176.V5",
+"Ten-Year Age Groups",
+false
+],
+[
+"D176.V51",
+"Five-Year Age Groups",
+false
+],
+[
+"D176.V52",
+"Single-Year Ages",
+false
+],
+[
+"D176.V6",
+"Infant Age Groups",
+false
+],
+[
+"D176.V7",
+"Sex",
+false
+],
+[
+"D176.V17",
+"Hispanic Origin",
+false
+],
+[
+"D176.V42",
+"Single Race 6",
+false
+],
+[
+"D176.V43",
+"Single Race 15",
+false
+],
+[
+"D176.V44",
+"Single/Multi Race 31",
+false
+],
+[
+"D176.V1-level1",
+"Year",
+false
+],
+[
+"D176.V1-level2",
+"Month",
+false
+],
+[
+"D176.V100-level1",
+"MMWR Year",
+false
+],
+[
+"D176.V100-level2",
+"MMWR Week",
+false
+],
+[
+"D176.V20",
+"Autopsy",
+false
+],
+[
+"D176.V21",
+"Place of Death",
+false
+],
+[
+"D176.V28",
+"UCD - 15 Leading Causes of Death",
+false
+],
+[
+"D176.V29",
+"UCD - 15 Leading Causes of Death (Infants)",
+false
+],
+[
+"D176.V2-level1",
+"UCD - ICD Chapter",
+false
+],
+[
+"D176.V2-level2",
+"UCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V2-level3",
+"Underlying Cause of death",
+false
+],
+[
+"D176.V4",
+"UCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V12",
+"UCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V22",
+"UCD - Injury Intent",
+false
+],
+[
+"D176.V23",
+"UCD - Injury Mechanism & All Other Leading Causes",
+false
+],
+[
+"D176.V25-level1",
+"UCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V25-level2",
+"UCD - Drug/Alcohol Induced Cause",
+false
+],
+[
+"D176.V13-level1",
+"MCD - ICD Chapter",
+false
+],
+[
+"D176.V13-level2",
+"MCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V13-level3",
+"Multiple Cause of death",
+false
+],
+[
+"D176.V15",
+"MCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V16",
+"MCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V26-level1",
+"MCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V26-level2",
+"MCD - Drug/Alcohol Induced Cause",
+false
+]
+],
+"nopts": 53
+},
+{
+"n": "B_2",
+"t": "select-one",
+"opts": [
+[
+"*None*",
+"None",
+true
+],
+[
+"D176.V10-level1",
+"Residence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V10-level2",
+"Residence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V27-level1",
+"Residence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level1",
+"Residence State (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level2",
+"Residence County (without Puerto Rico)",
+false
+],
+[
+"D176.V90-level1",
+"Residence States and Puerto Rico",
+false
+],
+[
+"D176.V90-level2",
+"Residence States and Puerto Rico County",
+false
+],
+[
+"D176.V19",
+"Residence 2013 Urbanization",
+false
+],
+[
+"D176.V11",
+"Residence 2006 Urbanization",
+false
+],
+[
+"D176.V18",
+"Residence 2023 Urbanization",
+false
+],
+[
+"D176.V80-level1",
+"Occurrence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V80-level2",
+"Occurrence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V77-level1",
+"Occurrence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level1",
+"Occurrence State (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level2",
+"Occurrence County (without Puerto Rico)",
+false
+],
+[
+"D176.V91-level1",
+"Occurrence States and Puerto Rico",
+false
+],
+[
+"D176.V91-level2",
+"Occurrence States and Puerto Rico County",
+false
+],
+[
+"D176.V89",
+"Occurrence 2013 Urbanization",
+false
+],
+[
+"D176.V81",
+"Occurrence 2006 Urbanization",
+false
+],
+[
+"D176.V82",
+"Occurrence 2023 Urbanization",
+false
+],
+[
+"D176.V5",
+"Ten-Year Age Groups",
+false
+],
+[
+"D176.V51",
+"Five-Year Age Groups",
+false
+],
+[
+"D176.V52",
+"Single-Year Ages",
+false
+],
+[
+"D176.V6",
+"Infant Age Groups",
+false
+],
+[
+"D176.V7",
+"Sex",
+false
+],
+[
+"D176.V17",
+"Hispanic Origin",
+false
+],
+[
+"D176.V42",
+"Single Race 6",
+false
+],
+[
+"D176.V43",
+"Single Race 15",
+false
+],
+[
+"D176.V44",
+"Single/Multi Race 31",
+false
+],
+[
+"D176.V1-level1",
+"Year",
+false
+],
+[
+"D176.V1-level2",
+"Month",
+false
+],
+[
+"D176.V100-level1",
+"MMWR Year",
+false
+],
+[
+"D176.V100-level2",
+"MMWR Week",
+false
+],
+[
+"D176.V20",
+"Autopsy",
+false
+],
+[
+"D176.V21",
+"Place of Death",
+false
+],
+[
+"D176.V28",
+"UCD - 15 Leading Causes of Death",
+false
+],
+[
+"D176.V29",
+"UCD - 15 Leading Causes of Death (Infants)",
+false
+],
+[
+"D176.V2-level1",
+"UCD - ICD Chapter",
+false
+],
+[
+"D176.V2-level2",
+"UCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V2-level3",
+"Underlying Cause of death",
+false
+],
+[
+"D176.V4",
+"UCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V12",
+"UCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V22",
+"UCD - Injury Intent",
+false
+],
+[
+"D176.V23",
+"UCD - Injury Mechanism & All Other Leading Causes",
+false
+],
+[
+"D176.V25-level1",
+"UCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V25-level2",
+"UCD - Drug/Alcohol Induced Cause",
+false
+],
+[
+"D176.V13-level1",
+"MCD - ICD Chapter",
+false
+],
+[
+"D176.V13-level2",
+"MCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V13-level3",
+"Multiple Cause of death",
+false
+],
+[
+"D176.V15",
+"MCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V16",
+"MCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V26-level1",
+"MCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V26-level2",
+"MCD - Drug/Alcohol Induced Cause",
+false
+]
+],
+"nopts": 54
+},
+{
+"n": "B_3",
+"t": "select-one",
+"opts": [
+[
+"*None*",
+"None",
+true
+],
+[
+"D176.V10-level1",
+"Residence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V10-level2",
+"Residence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V27-level1",
+"Residence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level1",
+"Residence State (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level2",
+"Residence County (without Puerto Rico)",
+false
+],
+[
+"D176.V90-level1",
+"Residence States and Puerto Rico",
+false
+],
+[
+"D176.V90-level2",
+"Residence States and Puerto Rico County",
+false
+],
+[
+"D176.V19",
+"Residence 2013 Urbanization",
+false
+],
+[
+"D176.V11",
+"Residence 2006 Urbanization",
+false
+],
+[
+"D176.V18",
+"Residence 2023 Urbanization",
+false
+],
+[
+"D176.V80-level1",
+"Occurrence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V80-level2",
+"Occurrence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V77-level1",
+"Occurrence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level1",
+"Occurrence State (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level2",
+"Occurrence County (without Puerto Rico)",
+false
+],
+[
+"D176.V91-level1",
+"Occurrence States and Puerto Rico",
+false
+],
+[
+"D176.V91-level2",
+"Occurrence States and Puerto Rico County",
+false
+],
+[
+"D176.V89",
+"Occurrence 2013 Urbanization",
+false
+],
+[
+"D176.V81",
+"Occurrence 2006 Urbanization",
+false
+],
+[
+"D176.V82",
+"Occurrence 2023 Urbanization",
+false
+],
+[
+"D176.V5",
+"Ten-Year Age Groups",
+false
+],
+[
+"D176.V51",
+"Five-Year Age Groups",
+false
+],
+[
+"D176.V52",
+"Single-Year Ages",
+false
+],
+[
+"D176.V6",
+"Infant Age Groups",
+false
+],
+[
+"D176.V7",
+"Sex",
+false
+],
+[
+"D176.V17",
+"Hispanic Origin",
+false
+],
+[
+"D176.V42",
+"Single Race 6",
+false
+],
+[
+"D176.V43",
+"Single Race 15",
+false
+],
+[
+"D176.V44",
+"Single/Multi Race 31",
+false
+],
+[
+"D176.V1-level1",
+"Year",
+false
+],
+[
+"D176.V1-level2",
+"Month",
+false
+],
+[
+"D176.V100-level1",
+"MMWR Year",
+false
+],
+[
+"D176.V100-level2",
+"MMWR Week",
+false
+],
+[
+"D176.V20",
+"Autopsy",
+false
+],
+[
+"D176.V21",
+"Place of Death",
+false
+],
+[
+"D176.V28",
+"UCD - 15 Leading Causes of Death",
+false
+],
+[
+"D176.V29",
+"UCD - 15 Leading Causes of Death (Infants)",
+false
+],
+[
+"D176.V2-level1",
+"UCD - ICD Chapter",
+false
+],
+[
+"D176.V2-level2",
+"UCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V2-level3",
+"Underlying Cause of death",
+false
+],
+[
+"D176.V4",
+"UCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V12",
+"UCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V22",
+"UCD - Injury Intent",
+false
+],
+[
+"D176.V23",
+"UCD - Injury Mechanism & All Other Leading Causes",
+false
+],
+[
+"D176.V25-level1",
+"UCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V25-level2",
+"UCD - Drug/Alcohol Induced Cause",
+false
+],
+[
+"D176.V13-level1",
+"MCD - ICD Chapter",
+false
+],
+[
+"D176.V13-level2",
+"MCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V13-level3",
+"Multiple Cause of death",
+false
+],
+[
+"D176.V15",
+"MCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V16",
+"MCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V26-level1",
+"MCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V26-level2",
+"MCD - Drug/Alcohol Induced Cause",
+false
+]
+],
+"nopts": 54
+},
+{
+"n": "B_4",
+"t": "select-one",
+"opts": [
+[
+"*None*",
+"None",
+true
+],
+[
+"D176.V10-level1",
+"Residence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V10-level2",
+"Residence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V27-level1",
+"Residence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level1",
+"Residence State (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level2",
+"Residence County (without Puerto Rico)",
+false
+],
+[
+"D176.V90-level1",
+"Residence States and Puerto Rico",
+false
+],
+[
+"D176.V90-level2",
+"Residence States and Puerto Rico County",
+false
+],
+[
+"D176.V19",
+"Residence 2013 Urbanization",
+false
+],
+[
+"D176.V11",
+"Residence 2006 Urbanization",
+false
+],
+[
+"D176.V18",
+"Residence 2023 Urbanization",
+false
+],
+[
+"D176.V80-level1",
+"Occurrence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V80-level2",
+"Occurrence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V77-level1",
+"Occurrence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level1",
+"Occurrence State (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level2",
+"Occurrence County (without Puerto Rico)",
+false
+],
+[
+"D176.V91-level1",
+"Occurrence States and Puerto Rico",
+false
+],
+[
+"D176.V91-level2",
+"Occurrence States and Puerto Rico County",
+false
+],
+[
+"D176.V89",
+"Occurrence 2013 Urbanization",
+false
+],
+[
+"D176.V81",
+"Occurrence 2006 Urbanization",
+false
+],
+[
+"D176.V82",
+"Occurrence 2023 Urbanization",
+false
+],
+[
+"D176.V5",
+"Ten-Year Age Groups",
+false
+],
+[
+"D176.V51",
+"Five-Year Age Groups",
+false
+],
+[
+"D176.V52",
+"Single-Year Ages",
+false
+],
+[
+"D176.V6",
+"Infant Age Groups",
+false
+],
+[
+"D176.V7",
+"Sex",
+false
+],
+[
+"D176.V17",
+"Hispanic Origin",
+false
+],
+[
+"D176.V42",
+"Single Race 6",
+false
+],
+[
+"D176.V43",
+"Single Race 15",
+false
+],
+[
+"D176.V44",
+"Single/Multi Race 31",
+false
+],
+[
+"D176.V1-level1",
+"Year",
+false
+],
+[
+"D176.V1-level2",
+"Month",
+false
+],
+[
+"D176.V100-level1",
+"MMWR Year",
+false
+],
+[
+"D176.V100-level2",
+"MMWR Week",
+false
+],
+[
+"D176.V20",
+"Autopsy",
+false
+],
+[
+"D176.V21",
+"Place of Death",
+false
+],
+[
+"D176.V28",
+"UCD - 15 Leading Causes of Death",
+false
+],
+[
+"D176.V29",
+"UCD - 15 Leading Causes of Death (Infants)",
+false
+],
+[
+"D176.V2-level1",
+"UCD - ICD Chapter",
+false
+],
+[
+"D176.V2-level2",
+"UCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V2-level3",
+"Underlying Cause of death",
+false
+],
+[
+"D176.V4",
+"UCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V12",
+"UCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V22",
+"UCD - Injury Intent",
+false
+],
+[
+"D176.V23",
+"UCD - Injury Mechanism & All Other Leading Causes",
+false
+],
+[
+"D176.V25-level1",
+"UCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V25-level2",
+"UCD - Drug/Alcohol Induced Cause",
+false
+],
+[
+"D176.V13-level1",
+"MCD - ICD Chapter",
+false
+],
+[
+"D176.V13-level2",
+"MCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V13-level3",
+"Multiple Cause of death",
+false
+],
+[
+"D176.V15",
+"MCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V16",
+"MCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V26-level1",
+"MCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V26-level2",
+"MCD - Drug/Alcohol Induced Cause",
+false
+]
+],
+"nopts": 54
+},
+{
+"n": "B_5",
+"t": "select-one",
+"opts": [
+[
+"*None*",
+"None",
+true
+],
+[
+"D176.V10-level1",
+"Residence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V10-level2",
+"Residence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V27-level1",
+"Residence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level1",
+"Residence State (without Puerto Rico)",
+false
+],
+[
+"D176.V9-level2",
+"Residence County (without Puerto Rico)",
+false
+],
+[
+"D176.V90-level1",
+"Residence States and Puerto Rico",
+false
+],
+[
+"D176.V90-level2",
+"Residence States and Puerto Rico County",
+false
+],
+[
+"D176.V19",
+"Residence 2013 Urbanization",
+false
+],
+[
+"D176.V11",
+"Residence 2006 Urbanization",
+false
+],
+[
+"D176.V18",
+"Residence 2023 Urbanization",
+false
+],
+[
+"D176.V80-level1",
+"Occurrence Census Region (without Puerto Rico)",
+false
+],
+[
+"D176.V80-level2",
+"Occurrence Census Division (without Puerto Rico)",
+false
+],
+[
+"D176.V77-level1",
+"Occurrence HHS Region (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level1",
+"Occurrence State (without Puerto Rico)",
+false
+],
+[
+"D176.V79-level2",
+"Occurrence County (without Puerto Rico)",
+false
+],
+[
+"D176.V91-level1",
+"Occurrence States and Puerto Rico",
+false
+],
+[
+"D176.V91-level2",
+"Occurrence States and Puerto Rico County",
+false
+],
+[
+"D176.V89",
+"Occurrence 2013 Urbanization",
+false
+],
+[
+"D176.V81",
+"Occurrence 2006 Urbanization",
+false
+],
+[
+"D176.V82",
+"Occurrence 2023 Urbanization",
+false
+],
+[
+"D176.V5",
+"Ten-Year Age Groups",
+false
+],
+[
+"D176.V51",
+"Five-Year Age Groups",
+false
+],
+[
+"D176.V52",
+"Single-Year Ages",
+false
+],
+[
+"D176.V6",
+"Infant Age Groups",
+false
+],
+[
+"D176.V7",
+"Sex",
+false
+],
+[
+"D176.V17",
+"Hispanic Origin",
+false
+],
+[
+"D176.V42",
+"Single Race 6",
+false
+],
+[
+"D176.V43",
+"Single Race 15",
+false
+],
+[
+"D176.V44",
+"Single/Multi Race 31",
+false
+],
+[
+"D176.V1-level1",
+"Year",
+false
+],
+[
+"D176.V1-level2",
+"Month",
+false
+],
+[
+"D176.V100-level1",
+"MMWR Year",
+false
+],
+[
+"D176.V100-level2",
+"MMWR Week",
+false
+],
+[
+"D176.V20",
+"Autopsy",
+false
+],
+[
+"D176.V21",
+"Place of Death",
+false
+],
+[
+"D176.V28",
+"UCD - 15 Leading Causes of Death",
+false
+],
+[
+"D176.V29",
+"UCD - 15 Leading Causes of Death (Infants)",
+false
+],
+[
+"D176.V2-level1",
+"UCD - ICD Chapter",
+false
+],
+[
+"D176.V2-level2",
+"UCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V2-level3",
+"Underlying Cause of death",
+false
+],
+[
+"D176.V4",
+"UCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V12",
+"UCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V22",
+"UCD - Injury Intent",
+false
+],
+[
+"D176.V23",
+"UCD - Injury Mechanism & All Other Leading Causes",
+false
+],
+[
+"D176.V25-level1",
+"UCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V25-level2",
+"UCD - Drug/Alcohol Induced Cause",
+false
+],
+[
+"D176.V13-level1",
+"MCD - ICD Chapter",
+false
+],
+[
+"D176.V13-level2",
+"MCD - ICD Sub-Chapter",
+false
+],
+[
+"D176.V13-level3",
+"Multiple Cause of death",
+false
+],
+[
+"D176.V15",
+"MCD - ICD-10 113 Cause List",
+false
+],
+[
+"D176.V16",
+"MCD - ICD-10 130 Cause List (Infants)",
+false
+],
+[
+"D176.V26-level1",
+"MCD - Drug/Alcohol Induced",
+false
+],
+[
+"D176.V26-level2",
+"MCD - Drug/Alcohol Induced Cause",
+false
+]
+],
+"nopts": 54
+},
+{
+"n": "M_1",
+"t": "checkbox",
+"v": "D176.M1",
+"c": true
+},
+{
+"n": "M_2",
+"t": "checkbox",
+"v": "D176.M2",
+"c": true
+},
+{
+"n": "M_3",
+"t": "checkbox",
+"v": "D176.M3",
+"c": true
+},
+{
+"n": "M_32",
+"t": "checkbox",
+"v": "D176.M32",
+"c": false
+},
+{
+"n": "M_31",
+"t": "checkbox",
+"v": "D176.M31",
+"c": false
+},
+{
+"n": "O_aar_enable",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_aar_CI",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_aar_SE",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "M_9",
+"t": "checkbox",
+"v": "D176.M9",
+"c": false
+},
+{
+"n": "O_title",
+"t": "text",
+"v": ""
+},
+{
+"n": "O_oc-sect1-request",
+"t": "hidden",
+"v": "close"
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_rate_per",
+"t": "select-one",
+"opts": [
+[
+"1000",
+"\u00a01,000\u00a0",
+false
+],
+[
+"10000",
+"\u00a010,000\u00a0",
+false
+],
+[
+"100000",
+"\u00a0100,000\u00a0",
+true
+],
+[
+"1000000",
+"\u00a01,000,000\u00a0",
+false
+]
+],
+"nopts": 4
+},
+{
+"n": "O_post_pops",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_aar_nonstd",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_aar_pop",
+"t": "select-one",
+"opts": [
+[
+"0000",
+"\u00a02000 U.S. Std. Population\u00a0",
+true
+],
+[
+"1940",
+"\u00a01940 U.S. Std. Million\u00a0",
+false
+],
+[
+"1970",
+"\u00a01970 U.S. Std. Million\u00a0",
+false
+],
+[
+"2000",
+"\u00a02000 U.S. Std. Million\u00a0",
+false
+],
+[
+"1111",
+"\u00a0World Std. Million (WHO 2000-2025)\u00a0",
+false
+],
+[
+"2222",
+"\u00a0World Std. Million (SEGI 1960)\u00a0",
+false
+]
+],
+"nopts": 6
+},
+{
+"n": "VM_D176.M6_D176.V1_S",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Years\u00a0",
+true
+],
+[
+"2018",
+"\u00a02018\u00a0",
+false
+],
+[
+"2019",
+"\u00a02019\u00a0",
+false
+],
+[
+"2020",
+"\u00a02020\u00a0",
+false
+],
+[
+"2021",
+"\u00a02021\u00a0",
+false
+],
+[
+"2022",
+"\u00a02022\u00a0",
+false
+],
+[
+"2023",
+"\u00a02023\u00a0",
+false
+],
+[
+"2024",
+"\u00a02024\u00a0",
+false
+],
+[
+"2025",
+"\u00a02025\u00a0",
+false
+],
+[
+"2026",
+"\u00a02026\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "VM_D176.M6_D176.V7",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All\u00a0",
+true
+],
+[
+"F",
+"\u00a0Female\u00a0",
+false
+],
+[
+"M",
+"\u00a0Male\u00a0",
+false
+]
+],
+"nopts": 3
+},
+{
+"n": "VM_D176.M6_D176.V17",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Origins\u00a0",
+true
+],
+[
+"2135-2",
+"\u00a0Hispanic or Latino\u00a0",
+false
+],
+[
+"2186-2",
+"\u00a0Not Hispanic or Latino\u00a0",
+false
+],
+[
+"NS",
+"\u00a0Not Stated\u00a0",
+false
+]
+],
+"nopts": 4
+},
+{
+"n": "VM_D176.M6_D176.V42",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Races\u00a0",
+true
+],
+[
+"1002-5",
+"\u00a0American Indian or Alaska Native\u00a0",
+false
+],
+[
+"A",
+"\u00a0Asian\u00a0",
+false
+],
+[
+"2054-5",
+"\u00a0Black or African American\u00a0",
+false
+],
+[
+"NHOPI",
+"\u00a0Native Hawaiian or Other Pacific Islander\u00a0",
+false
+],
+[
+"2106-3",
+"\u00a0White\u00a0",
+false
+],
+[
+"M",
+"\u00a0More than one race\u00a0",
+false
+],
+[
+"999",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 8
+},
+{
+"n": "VM_D176.M6_D176.V10",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_location",
+"t": "radio",
+"v": "D176.V9",
+"c": true
+},
+{
+"n": "O_location",
+"t": "radio",
+"v": "D176.V10",
+"c": false
+},
+{
+"n": "O_location",
+"t": "radio",
+"v": "D176.V27",
+"c": false
+},
+{
+"n": "O_location",
+"t": "radio",
+"v": "D176.V90",
+"c": false
+},
+{
+"n": "finder-stage-D176.V9",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V9_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V9",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V9-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V9-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V9",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"01",
+"+\u00a001\u00a0\u00a0(Alabama)\u00a0\u00a0",
+false
+],
+[
+"02",
+"+\u00a002\u00a0\u00a0(Alaska)\u00a0\u00a0",
+false
+],
+[
+"04",
+"+\u00a004\u00a0\u00a0(Arizona)\u00a0\u00a0",
+false
+],
+[
+"05",
+"+\u00a005\u00a0\u00a0(Arkansas)\u00a0\u00a0",
+false
+],
+[
+"06",
+"+\u00a006\u00a0\u00a0(California)\u00a0\u00a0",
+false
+],
+[
+"08",
+"+\u00a008\u00a0\u00a0(Colorado)\u00a0\u00a0",
+false
+],
+[
+"09",
+"+\u00a009\u00a0\u00a0(Connecticut)\u00a0\u00a0",
+false
+],
+[
+"10",
+"+\u00a010\u00a0\u00a0(Delaware)\u00a0\u00a0",
+false
+],
+[
+"11",
+"+\u00a011\u00a0\u00a0(District of Columbia)\u00a0\u00a0",
+false
+],
+[
+"12",
+"+\u00a012\u00a0\u00a0(Florida)\u00a0\u00a0",
+false
+],
+[
+"13",
+"+\u00a013\u00a0\u00a0(Georgia)\u00a0\u00a0",
+false
+],
+[
+"15",
+"+\u00a015\u00a0\u00a0(Hawaii)\u00a0\u00a0",
+false
+],
+[
+"16",
+"+\u00a016\u00a0\u00a0(Idaho)\u00a0\u00a0",
+false
+],
+[
+"17",
+"+\u00a017\u00a0\u00a0(Illinois)\u00a0\u00a0",
+false
+],
+[
+"18",
+"+\u00a018\u00a0\u00a0(Indiana)\u00a0\u00a0",
+false
+],
+[
+"19",
+"+\u00a019\u00a0\u00a0(Iowa)\u00a0\u00a0",
+false
+],
+[
+"20",
+"+\u00a020\u00a0\u00a0(Kansas)\u00a0\u00a0",
+false
+],
+[
+"21",
+"+\u00a021\u00a0\u00a0(Kentucky)\u00a0\u00a0",
+false
+],
+[
+"22",
+"+\u00a022\u00a0\u00a0(Louisiana)\u00a0\u00a0",
+false
+],
+[
+"23",
+"+\u00a023\u00a0\u00a0(Maine)\u00a0\u00a0",
+false
+],
+[
+"24",
+"+\u00a024\u00a0\u00a0(Maryland)\u00a0\u00a0",
+false
+],
+[
+"25",
+"+\u00a025\u00a0\u00a0(Massachusetts)\u00a0\u00a0",
+false
+],
+[
+"26",
+"+\u00a026\u00a0\u00a0(Michigan)\u00a0\u00a0",
+false
+],
+[
+"27",
+"+\u00a027\u00a0\u00a0(Minnesota)\u00a0\u00a0",
+false
+],
+[
+"28",
+"+\u00a028\u00a0\u00a0(Mississippi)\u00a0\u00a0",
+false
+],
+[
+"29",
+"+\u00a029\u00a0\u00a0(Missouri)\u00a0\u00a0",
+false
+],
+[
+"30",
+"+\u00a030\u00a0\u00a0(Montana)\u00a0\u00a0",
+false
+],
+[
+"31",
+"+\u00a031\u00a0\u00a0(Nebraska)\u00a0\u00a0",
+false
+],
+[
+"32",
+"+\u00a032\u00a0\u00a0(Nevada)\u00a0\u00a0",
+false
+],
+[
+"33",
+"+\u00a033\u00a0\u00a0(New Hampshire)\u00a0\u00a0",
+false
+],
+[
+"34",
+"+\u00a034\u00a0\u00a0(New Jersey)\u00a0\u00a0",
+false
+],
+[
+"35",
+"+\u00a035\u00a0\u00a0(New Mexico)\u00a0\u00a0",
+false
+],
+[
+"36",
+"+\u00a036\u00a0\u00a0(New York)\u00a0\u00a0",
+false
+],
+[
+"37",
+"+\u00a037\u00a0\u00a0(North Carolina)\u00a0\u00a0",
+false
+],
+[
+"38",
+"+\u00a038\u00a0\u00a0(North Dakota)\u00a0\u00a0",
+false
+],
+[
+"39",
+"+\u00a039\u00a0\u00a0(Ohio)\u00a0\u00a0",
+false
+],
+[
+"40",
+"+\u00a040\u00a0\u00a0(Oklahoma)\u00a0\u00a0",
+false
+],
+[
+"41",
+"+\u00a041\u00a0\u00a0(Oregon)\u00a0\u00a0",
+false
+],
+[
+"42",
+"+\u00a042\u00a0\u00a0(Pennsylvania)\u00a0\u00a0",
+false
+],
+[
+"44",
+"+\u00a044\u00a0\u00a0(Rhode Island)\u00a0\u00a0",
+false
+],
+[
+"45",
+"+\u00a045\u00a0\u00a0(South Carolina)\u00a0\u00a0",
+false
+],
+[
+"46",
+"+\u00a046\u00a0\u00a0(South Dakota)\u00a0\u00a0",
+false
+],
+[
+"47",
+"+\u00a047\u00a0\u00a0(Tennessee)\u00a0\u00a0",
+false
+],
+[
+"48",
+"+\u00a048\u00a0\u00a0(Texas)\u00a0\u00a0",
+false
+],
+[
+"49",
+"+\u00a049\u00a0\u00a0(Utah)\u00a0\u00a0",
+false
+],
+[
+"50",
+"+\u00a050\u00a0\u00a0(Vermont)\u00a0\u00a0",
+false
+],
+[
+"51",
+"+\u00a051\u00a0\u00a0(Virginia)\u00a0\u00a0",
+false
+],
+[
+"53",
+"+\u00a053\u00a0\u00a0(Washington)\u00a0\u00a0",
+false
+],
+[
+"54",
+"+\u00a054\u00a0\u00a0(West Virginia)\u00a0\u00a0",
+false
+],
+[
+"55",
+"+\u00a055\u00a0\u00a0(Wisconsin)\u00a0\u00a0",
+false
+],
+[
+"56",
+"+\u00a056\u00a0\u00a0(Wyoming)\u00a0\u00a0",
+false
+]
+],
+"nopts": 52
+},
+{
+"n": "I_D176.V9",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V9-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V9-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V9-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V10",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V10_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V10",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V10-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V10-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V10",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"CENS-R1",
+"+\u00a0CENS-R1\u00a0\u00a0(Census Region 1: Northeast)\u00a0\u00a0",
+false
+],
+[
+"CENS-R2",
+"+\u00a0CENS-R2\u00a0\u00a0(Census Region 2: Midwest)\u00a0\u00a0",
+false
+],
+[
+"CENS-R3",
+"+\u00a0CENS-R3\u00a0\u00a0(Census Region 3: South)\u00a0\u00a0",
+false
+],
+[
+"CENS-R4",
+"+\u00a0CENS-R4\u00a0\u00a0(Census Region 4: West)\u00a0\u00a0",
+false
+]
+],
+"nopts": 5
+},
+{
+"n": "I_D176.V10",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V10-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V10-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V10-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V10-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V27",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V27_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V27",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V27-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V27-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V27",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"HHS1",
+"+\u00a0HHS1\u00a0\u00a0(HHS Region #1 CT, ME, MA, NH, RI, VT)\u00a0\u00a0",
+false
+],
+[
+"HHS2",
+"+\u00a0HHS2\u00a0\u00a0(HHS Region #2 NJ, NY)\u00a0\u00a0",
+false
+],
+[
+"HHS3",
+"+\u00a0HHS3\u00a0\u00a0(HHS Region #3 DE, DC, MD, PA, VA, WV)\u00a0\u00a0",
+false
+],
+[
+"HHS4",
+"+\u00a0HHS4\u00a0\u00a0(HHS Region #4 AL, FL, GA, KY, MS, NC, SC, TN)\u00a0\u00a0",
+false
+],
+[
+"HHS5",
+"+\u00a0HHS5\u00a0\u00a0(HHS Region #5 IL, IN, MI, MN, OH, WI)\u00a0\u00a0",
+false
+],
+[
+"HHS6",
+"+\u00a0HHS6\u00a0\u00a0(HHS Region #6 AR, LA, NM, OK, TX)\u00a0\u00a0",
+false
+],
+[
+"HHS7",
+"+\u00a0HHS7\u00a0\u00a0(HHS Region #7 IA, KS, MO, NE)\u00a0\u00a0",
+false
+],
+[
+"HHS8",
+"+\u00a0HHS8\u00a0\u00a0(HHS Region #8 CO, MT, ND, SD, UT, WY)\u00a0\u00a0",
+false
+],
+[
+"HHS9",
+"+\u00a0HHS9\u00a0\u00a0(HHS Region #9 AZ, CA, HI, NV)\u00a0\u00a0",
+false
+],
+[
+"HHS10",
+"+\u00a0HHS10\u00a0\u00a0(HHS Region #10 AK, ID, OR, WA)\u00a0\u00a0",
+false
+]
+],
+"nopts": 11
+},
+{
+"n": "I_D176.V27",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V27-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V27-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V27-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V27-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V90",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V90_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V90",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V90-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V90-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V90",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States and Puerto Rico)",
+true
+],
+[
+"01",
+"+\u00a001\u00a0\u00a0(Alabama)\u00a0\u00a0",
+false
+],
+[
+"02",
+"+\u00a002\u00a0\u00a0(Alaska)\u00a0\u00a0",
+false
+],
+[
+"04",
+"+\u00a004\u00a0\u00a0(Arizona)\u00a0\u00a0",
+false
+],
+[
+"05",
+"+\u00a005\u00a0\u00a0(Arkansas)\u00a0\u00a0",
+false
+],
+[
+"06",
+"+\u00a006\u00a0\u00a0(California)\u00a0\u00a0",
+false
+],
+[
+"08",
+"+\u00a008\u00a0\u00a0(Colorado)\u00a0\u00a0",
+false
+],
+[
+"09",
+"+\u00a009\u00a0\u00a0(Connecticut)\u00a0\u00a0",
+false
+],
+[
+"10",
+"+\u00a010\u00a0\u00a0(Delaware)\u00a0\u00a0",
+false
+],
+[
+"11",
+"+\u00a011\u00a0\u00a0(District of Columbia)\u00a0\u00a0",
+false
+],
+[
+"12",
+"+\u00a012\u00a0\u00a0(Florida)\u00a0\u00a0",
+false
+],
+[
+"13",
+"+\u00a013\u00a0\u00a0(Georgia)\u00a0\u00a0",
+false
+],
+[
+"15",
+"+\u00a015\u00a0\u00a0(Hawaii)\u00a0\u00a0",
+false
+],
+[
+"16",
+"+\u00a016\u00a0\u00a0(Idaho)\u00a0\u00a0",
+false
+],
+[
+"17",
+"+\u00a017\u00a0\u00a0(Illinois)\u00a0\u00a0",
+false
+],
+[
+"18",
+"+\u00a018\u00a0\u00a0(Indiana)\u00a0\u00a0",
+false
+],
+[
+"19",
+"+\u00a019\u00a0\u00a0(Iowa)\u00a0\u00a0",
+false
+],
+[
+"20",
+"+\u00a020\u00a0\u00a0(Kansas)\u00a0\u00a0",
+false
+],
+[
+"21",
+"+\u00a021\u00a0\u00a0(Kentucky)\u00a0\u00a0",
+false
+],
+[
+"22",
+"+\u00a022\u00a0\u00a0(Louisiana)\u00a0\u00a0",
+false
+],
+[
+"23",
+"+\u00a023\u00a0\u00a0(Maine)\u00a0\u00a0",
+false
+],
+[
+"24",
+"+\u00a024\u00a0\u00a0(Maryland)\u00a0\u00a0",
+false
+],
+[
+"25",
+"+\u00a025\u00a0\u00a0(Massachusetts)\u00a0\u00a0",
+false
+],
+[
+"26",
+"+\u00a026\u00a0\u00a0(Michigan)\u00a0\u00a0",
+false
+],
+[
+"27",
+"+\u00a027\u00a0\u00a0(Minnesota)\u00a0\u00a0",
+false
+],
+[
+"28",
+"+\u00a028\u00a0\u00a0(Mississippi)\u00a0\u00a0",
+false
+],
+[
+"29",
+"+\u00a029\u00a0\u00a0(Missouri)\u00a0\u00a0",
+false
+],
+[
+"30",
+"+\u00a030\u00a0\u00a0(Montana)\u00a0\u00a0",
+false
+],
+[
+"31",
+"+\u00a031\u00a0\u00a0(Nebraska)\u00a0\u00a0",
+false
+],
+[
+"32",
+"+\u00a032\u00a0\u00a0(Nevada)\u00a0\u00a0",
+false
+],
+[
+"33",
+"+\u00a033\u00a0\u00a0(New Hampshire)\u00a0\u00a0",
+false
+],
+[
+"34",
+"+\u00a034\u00a0\u00a0(New Jersey)\u00a0\u00a0",
+false
+],
+[
+"35",
+"+\u00a035\u00a0\u00a0(New Mexico)\u00a0\u00a0",
+false
+],
+[
+"36",
+"+\u00a036\u00a0\u00a0(New York)\u00a0\u00a0",
+false
+],
+[
+"37",
+"+\u00a037\u00a0\u00a0(North Carolina)\u00a0\u00a0",
+false
+],
+[
+"38",
+"+\u00a038\u00a0\u00a0(North Dakota)\u00a0\u00a0",
+false
+],
+[
+"39",
+"+\u00a039\u00a0\u00a0(Ohio)\u00a0\u00a0",
+false
+],
+[
+"40",
+"+\u00a040\u00a0\u00a0(Oklahoma)\u00a0\u00a0",
+false
+],
+[
+"41",
+"+\u00a041\u00a0\u00a0(Oregon)\u00a0\u00a0",
+false
+],
+[
+"42",
+"+\u00a042\u00a0\u00a0(Pennsylvania)\u00a0\u00a0",
+false
+],
+[
+"44",
+"+\u00a044\u00a0\u00a0(Rhode Island)\u00a0\u00a0",
+false
+],
+[
+"45",
+"+\u00a045\u00a0\u00a0(South Carolina)\u00a0\u00a0",
+false
+],
+[
+"46",
+"+\u00a046\u00a0\u00a0(South Dakota)\u00a0\u00a0",
+false
+],
+[
+"47",
+"+\u00a047\u00a0\u00a0(Tennessee)\u00a0\u00a0",
+false
+],
+[
+"48",
+"+\u00a048\u00a0\u00a0(Texas)\u00a0\u00a0",
+false
+],
+[
+"49",
+"+\u00a049\u00a0\u00a0(Utah)\u00a0\u00a0",
+false
+],
+[
+"50",
+"+\u00a050\u00a0\u00a0(Vermont)\u00a0\u00a0",
+false
+],
+[
+"51",
+"+\u00a051\u00a0\u00a0(Virginia)\u00a0\u00a0",
+false
+],
+[
+"53",
+"+\u00a053\u00a0\u00a0(Washington)\u00a0\u00a0",
+false
+],
+[
+"54",
+"+\u00a054\u00a0\u00a0(West Virginia)\u00a0\u00a0",
+false
+],
+[
+"55",
+"+\u00a055\u00a0\u00a0(Wisconsin)\u00a0\u00a0",
+false
+],
+[
+"56",
+"+\u00a056\u00a0\u00a0(Wyoming)\u00a0\u00a0",
+false
+],
+[
+"72",
+"+\u00a072\u00a0\u00a0(Puerto Rico)\u00a0\u00a0",
+false
+]
+],
+"nopts": 53
+},
+{
+"n": "I_D176.V90",
+"t": "textarea",
+"v": "*All* (The United States and Puerto Rico)\n"
+},
+{
+"n": "finder-action-D176.V90-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V90-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V90-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "O_urban",
+"t": "radio",
+"v": "D176.V19",
+"c": true
+},
+{
+"n": "O_urban",
+"t": "radio",
+"v": "D176.V11",
+"c": false
+},
+{
+"n": "O_urban",
+"t": "radio",
+"v": "D176.V18",
+"c": false
+},
+{
+"n": "V_D176.V19",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+]
+],
+"nopts": 7
+},
+{
+"n": "V_D176.V11",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+]
+],
+"nopts": 7
+},
+{
+"n": "V_D176.V18",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+],
+[
+"9",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 8
+},
+{
+"n": "O_death_location",
+"t": "radio",
+"v": "D176.V79",
+"c": true
+},
+{
+"n": "O_death_location",
+"t": "radio",
+"v": "D176.V80",
+"c": false
+},
+{
+"n": "O_death_location",
+"t": "radio",
+"v": "D176.V77",
+"c": false
+},
+{
+"n": "O_death_location",
+"t": "radio",
+"v": "D176.V91",
+"c": false
+},
+{
+"n": "finder-stage-D176.V79",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V79_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V79",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V79-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V79-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V79",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"01",
+"+\u00a001\u00a0\u00a0(Alabama)\u00a0\u00a0",
+false
+],
+[
+"02",
+"+\u00a002\u00a0\u00a0(Alaska)\u00a0\u00a0",
+false
+],
+[
+"04",
+"+\u00a004\u00a0\u00a0(Arizona)\u00a0\u00a0",
+false
+],
+[
+"05",
+"+\u00a005\u00a0\u00a0(Arkansas)\u00a0\u00a0",
+false
+],
+[
+"06",
+"+\u00a006\u00a0\u00a0(California)\u00a0\u00a0",
+false
+],
+[
+"08",
+"+\u00a008\u00a0\u00a0(Colorado)\u00a0\u00a0",
+false
+],
+[
+"09",
+"+\u00a009\u00a0\u00a0(Connecticut)\u00a0\u00a0",
+false
+],
+[
+"10",
+"+\u00a010\u00a0\u00a0(Delaware)\u00a0\u00a0",
+false
+],
+[
+"11",
+"+\u00a011\u00a0\u00a0(District of Columbia)\u00a0\u00a0",
+false
+],
+[
+"12",
+"+\u00a012\u00a0\u00a0(Florida)\u00a0\u00a0",
+false
+],
+[
+"13",
+"+\u00a013\u00a0\u00a0(Georgia)\u00a0\u00a0",
+false
+],
+[
+"15",
+"+\u00a015\u00a0\u00a0(Hawaii)\u00a0\u00a0",
+false
+],
+[
+"16",
+"+\u00a016\u00a0\u00a0(Idaho)\u00a0\u00a0",
+false
+],
+[
+"17",
+"+\u00a017\u00a0\u00a0(Illinois)\u00a0\u00a0",
+false
+],
+[
+"18",
+"+\u00a018\u00a0\u00a0(Indiana)\u00a0\u00a0",
+false
+],
+[
+"19",
+"+\u00a019\u00a0\u00a0(Iowa)\u00a0\u00a0",
+false
+],
+[
+"20",
+"+\u00a020\u00a0\u00a0(Kansas)\u00a0\u00a0",
+false
+],
+[
+"21",
+"+\u00a021\u00a0\u00a0(Kentucky)\u00a0\u00a0",
+false
+],
+[
+"22",
+"+\u00a022\u00a0\u00a0(Louisiana)\u00a0\u00a0",
+false
+],
+[
+"23",
+"+\u00a023\u00a0\u00a0(Maine)\u00a0\u00a0",
+false
+],
+[
+"24",
+"+\u00a024\u00a0\u00a0(Maryland)\u00a0\u00a0",
+false
+],
+[
+"25",
+"+\u00a025\u00a0\u00a0(Massachusetts)\u00a0\u00a0",
+false
+],
+[
+"26",
+"+\u00a026\u00a0\u00a0(Michigan)\u00a0\u00a0",
+false
+],
+[
+"27",
+"+\u00a027\u00a0\u00a0(Minnesota)\u00a0\u00a0",
+false
+],
+[
+"28",
+"+\u00a028\u00a0\u00a0(Mississippi)\u00a0\u00a0",
+false
+],
+[
+"29",
+"+\u00a029\u00a0\u00a0(Missouri)\u00a0\u00a0",
+false
+],
+[
+"30",
+"+\u00a030\u00a0\u00a0(Montana)\u00a0\u00a0",
+false
+],
+[
+"31",
+"+\u00a031\u00a0\u00a0(Nebraska)\u00a0\u00a0",
+false
+],
+[
+"32",
+"+\u00a032\u00a0\u00a0(Nevada)\u00a0\u00a0",
+false
+],
+[
+"33",
+"+\u00a033\u00a0\u00a0(New Hampshire)\u00a0\u00a0",
+false
+],
+[
+"34",
+"+\u00a034\u00a0\u00a0(New Jersey)\u00a0\u00a0",
+false
+],
+[
+"35",
+"+\u00a035\u00a0\u00a0(New Mexico)\u00a0\u00a0",
+false
+],
+[
+"36",
+"+\u00a036\u00a0\u00a0(New York)\u00a0\u00a0",
+false
+],
+[
+"37",
+"+\u00a037\u00a0\u00a0(North Carolina)\u00a0\u00a0",
+false
+],
+[
+"38",
+"+\u00a038\u00a0\u00a0(North Dakota)\u00a0\u00a0",
+false
+],
+[
+"39",
+"+\u00a039\u00a0\u00a0(Ohio)\u00a0\u00a0",
+false
+],
+[
+"40",
+"+\u00a040\u00a0\u00a0(Oklahoma)\u00a0\u00a0",
+false
+],
+[
+"41",
+"+\u00a041\u00a0\u00a0(Oregon)\u00a0\u00a0",
+false
+],
+[
+"42",
+"+\u00a042\u00a0\u00a0(Pennsylvania)\u00a0\u00a0",
+false
+],
+[
+"44",
+"+\u00a044\u00a0\u00a0(Rhode Island)\u00a0\u00a0",
+false
+],
+[
+"45",
+"+\u00a045\u00a0\u00a0(South Carolina)\u00a0\u00a0",
+false
+],
+[
+"46",
+"+\u00a046\u00a0\u00a0(South Dakota)\u00a0\u00a0",
+false
+],
+[
+"47",
+"+\u00a047\u00a0\u00a0(Tennessee)\u00a0\u00a0",
+false
+],
+[
+"48",
+"+\u00a048\u00a0\u00a0(Texas)\u00a0\u00a0",
+false
+],
+[
+"49",
+"+\u00a049\u00a0\u00a0(Utah)\u00a0\u00a0",
+false
+],
+[
+"50",
+"+\u00a050\u00a0\u00a0(Vermont)\u00a0\u00a0",
+false
+],
+[
+"51",
+"+\u00a051\u00a0\u00a0(Virginia)\u00a0\u00a0",
+false
+],
+[
+"53",
+"+\u00a053\u00a0\u00a0(Washington)\u00a0\u00a0",
+false
+],
+[
+"54",
+"+\u00a054\u00a0\u00a0(West Virginia)\u00a0\u00a0",
+false
+],
+[
+"55",
+"+\u00a055\u00a0\u00a0(Wisconsin)\u00a0\u00a0",
+false
+],
+[
+"56",
+"+\u00a056\u00a0\u00a0(Wyoming)\u00a0\u00a0",
+false
+]
+],
+"nopts": 52
+},
+{
+"n": "I_D176.V79",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V79-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V79-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V79-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V80",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V80_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V80",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V80-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V80-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V80",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"CENS-R1",
+"+\u00a0CENS-R1\u00a0\u00a0(Census Region 1: Northeast)\u00a0\u00a0",
+false
+],
+[
+"CENS-R2",
+"+\u00a0CENS-R2\u00a0\u00a0(Census Region 2: Midwest)\u00a0\u00a0",
+false
+],
+[
+"CENS-R3",
+"+\u00a0CENS-R3\u00a0\u00a0(Census Region 3: South)\u00a0\u00a0",
+false
+],
+[
+"CENS-R4",
+"+\u00a0CENS-R4\u00a0\u00a0(Census Region 4: West)\u00a0\u00a0",
+false
+]
+],
+"nopts": 5
+},
+{
+"n": "I_D176.V80",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V80-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V80-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V80-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V80-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V77",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V77_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V77",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V77-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V77-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V77",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States)",
+true
+],
+[
+"HHS1",
+"+\u00a0HHS1\u00a0\u00a0(HHS Region #1 CT, ME, MA, NH, RI, VT)\u00a0\u00a0",
+false
+],
+[
+"HHS2",
+"+\u00a0HHS2\u00a0\u00a0(HHS Region #2 NJ, NY)\u00a0\u00a0",
+false
+],
+[
+"HHS3",
+"+\u00a0HHS3\u00a0\u00a0(HHS Region #3 DE, DC, MD, PA, VA, WV)\u00a0\u00a0",
+false
+],
+[
+"HHS4",
+"+\u00a0HHS4\u00a0\u00a0(HHS Region #4 AL, FL, GA, KY, MS, NC, SC, TN)\u00a0\u00a0",
+false
+],
+[
+"HHS5",
+"+\u00a0HHS5\u00a0\u00a0(HHS Region #5 IL, IN, MI, MN, OH, WI)\u00a0\u00a0",
+false
+],
+[
+"HHS6",
+"+\u00a0HHS6\u00a0\u00a0(HHS Region #6 AR, LA, NM, OK, TX)\u00a0\u00a0",
+false
+],
+[
+"HHS7",
+"+\u00a0HHS7\u00a0\u00a0(HHS Region #7 IA, KS, MO, NE)\u00a0\u00a0",
+false
+],
+[
+"HHS8",
+"+\u00a0HHS8\u00a0\u00a0(HHS Region #8 CO, MT, ND, SD, UT, WY)\u00a0\u00a0",
+false
+],
+[
+"HHS9",
+"+\u00a0HHS9\u00a0\u00a0(HHS Region #9 AZ, CA, HI, NV)\u00a0\u00a0",
+false
+],
+[
+"HHS10",
+"+\u00a0HHS10\u00a0\u00a0(HHS Region #10 AK, ID, OR, WA)\u00a0\u00a0",
+false
+]
+],
+"nopts": 11
+},
+{
+"n": "I_D176.V77",
+"t": "textarea",
+"v": "*All* (The United States)\n"
+},
+{
+"n": "finder-action-D176.V77-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V77-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V77-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V77-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V91",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V91_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V91",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V91-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V91-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V91",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(The United States and Puerto Rico)",
+true
+],
+[
+"01",
+"+\u00a001\u00a0\u00a0(Alabama)\u00a0\u00a0",
+false
+],
+[
+"02",
+"+\u00a002\u00a0\u00a0(Alaska)\u00a0\u00a0",
+false
+],
+[
+"04",
+"+\u00a004\u00a0\u00a0(Arizona)\u00a0\u00a0",
+false
+],
+[
+"05",
+"+\u00a005\u00a0\u00a0(Arkansas)\u00a0\u00a0",
+false
+],
+[
+"06",
+"+\u00a006\u00a0\u00a0(California)\u00a0\u00a0",
+false
+],
+[
+"08",
+"+\u00a008\u00a0\u00a0(Colorado)\u00a0\u00a0",
+false
+],
+[
+"09",
+"+\u00a009\u00a0\u00a0(Connecticut)\u00a0\u00a0",
+false
+],
+[
+"10",
+"+\u00a010\u00a0\u00a0(Delaware)\u00a0\u00a0",
+false
+],
+[
+"11",
+"+\u00a011\u00a0\u00a0(District of Columbia)\u00a0\u00a0",
+false
+],
+[
+"12",
+"+\u00a012\u00a0\u00a0(Florida)\u00a0\u00a0",
+false
+],
+[
+"13",
+"+\u00a013\u00a0\u00a0(Georgia)\u00a0\u00a0",
+false
+],
+[
+"15",
+"+\u00a015\u00a0\u00a0(Hawaii)\u00a0\u00a0",
+false
+],
+[
+"16",
+"+\u00a016\u00a0\u00a0(Idaho)\u00a0\u00a0",
+false
+],
+[
+"17",
+"+\u00a017\u00a0\u00a0(Illinois)\u00a0\u00a0",
+false
+],
+[
+"18",
+"+\u00a018\u00a0\u00a0(Indiana)\u00a0\u00a0",
+false
+],
+[
+"19",
+"+\u00a019\u00a0\u00a0(Iowa)\u00a0\u00a0",
+false
+],
+[
+"20",
+"+\u00a020\u00a0\u00a0(Kansas)\u00a0\u00a0",
+false
+],
+[
+"21",
+"+\u00a021\u00a0\u00a0(Kentucky)\u00a0\u00a0",
+false
+],
+[
+"22",
+"+\u00a022\u00a0\u00a0(Louisiana)\u00a0\u00a0",
+false
+],
+[
+"23",
+"+\u00a023\u00a0\u00a0(Maine)\u00a0\u00a0",
+false
+],
+[
+"24",
+"+\u00a024\u00a0\u00a0(Maryland)\u00a0\u00a0",
+false
+],
+[
+"25",
+"+\u00a025\u00a0\u00a0(Massachusetts)\u00a0\u00a0",
+false
+],
+[
+"26",
+"+\u00a026\u00a0\u00a0(Michigan)\u00a0\u00a0",
+false
+],
+[
+"27",
+"+\u00a027\u00a0\u00a0(Minnesota)\u00a0\u00a0",
+false
+],
+[
+"28",
+"+\u00a028\u00a0\u00a0(Mississippi)\u00a0\u00a0",
+false
+],
+[
+"29",
+"+\u00a029\u00a0\u00a0(Missouri)\u00a0\u00a0",
+false
+],
+[
+"30",
+"+\u00a030\u00a0\u00a0(Montana)\u00a0\u00a0",
+false
+],
+[
+"31",
+"+\u00a031\u00a0\u00a0(Nebraska)\u00a0\u00a0",
+false
+],
+[
+"32",
+"+\u00a032\u00a0\u00a0(Nevada)\u00a0\u00a0",
+false
+],
+[
+"33",
+"+\u00a033\u00a0\u00a0(New Hampshire)\u00a0\u00a0",
+false
+],
+[
+"34",
+"+\u00a034\u00a0\u00a0(New Jersey)\u00a0\u00a0",
+false
+],
+[
+"35",
+"+\u00a035\u00a0\u00a0(New Mexico)\u00a0\u00a0",
+false
+],
+[
+"36",
+"+\u00a036\u00a0\u00a0(New York)\u00a0\u00a0",
+false
+],
+[
+"37",
+"+\u00a037\u00a0\u00a0(North Carolina)\u00a0\u00a0",
+false
+],
+[
+"38",
+"+\u00a038\u00a0\u00a0(North Dakota)\u00a0\u00a0",
+false
+],
+[
+"39",
+"+\u00a039\u00a0\u00a0(Ohio)\u00a0\u00a0",
+false
+],
+[
+"40",
+"+\u00a040\u00a0\u00a0(Oklahoma)\u00a0\u00a0",
+false
+],
+[
+"41",
+"+\u00a041\u00a0\u00a0(Oregon)\u00a0\u00a0",
+false
+],
+[
+"42",
+"+\u00a042\u00a0\u00a0(Pennsylvania)\u00a0\u00a0",
+false
+],
+[
+"44",
+"+\u00a044\u00a0\u00a0(Rhode Island)\u00a0\u00a0",
+false
+],
+[
+"45",
+"+\u00a045\u00a0\u00a0(South Carolina)\u00a0\u00a0",
+false
+],
+[
+"46",
+"+\u00a046\u00a0\u00a0(South Dakota)\u00a0\u00a0",
+false
+],
+[
+"47",
+"+\u00a047\u00a0\u00a0(Tennessee)\u00a0\u00a0",
+false
+],
+[
+"48",
+"+\u00a048\u00a0\u00a0(Texas)\u00a0\u00a0",
+false
+],
+[
+"49",
+"+\u00a049\u00a0\u00a0(Utah)\u00a0\u00a0",
+false
+],
+[
+"50",
+"+\u00a050\u00a0\u00a0(Vermont)\u00a0\u00a0",
+false
+],
+[
+"51",
+"+\u00a051\u00a0\u00a0(Virginia)\u00a0\u00a0",
+false
+],
+[
+"53",
+"+\u00a053\u00a0\u00a0(Washington)\u00a0\u00a0",
+false
+],
+[
+"54",
+"+\u00a054\u00a0\u00a0(West Virginia)\u00a0\u00a0",
+false
+],
+[
+"55",
+"+\u00a055\u00a0\u00a0(Wisconsin)\u00a0\u00a0",
+false
+],
+[
+"56",
+"+\u00a056\u00a0\u00a0(Wyoming)\u00a0\u00a0",
+false
+],
+[
+"72",
+"+\u00a072\u00a0\u00a0(Puerto Rico)\u00a0\u00a0",
+false
+]
+],
+"nopts": 53
+},
+{
+"n": "I_D176.V91",
+"t": "textarea",
+"v": "*All* (The United States and Puerto Rico)\n"
+},
+{
+"n": "finder-action-D176.V91-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V91-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V91-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "O_death_urban",
+"t": "radio",
+"v": "D176.V89",
+"c": true
+},
+{
+"n": "O_death_urban",
+"t": "radio",
+"v": "D176.V81",
+"c": false
+},
+{
+"n": "O_death_urban",
+"t": "radio",
+"v": "D176.V82",
+"c": false
+},
+{
+"n": "V_D176.V89",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+]
+],
+"nopts": 7
+},
+{
+"n": "V_D176.V81",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+]
+],
+"nopts": 7
+},
+{
+"n": "V_D176.V82",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Categories\u00a0",
+true
+],
+[
+"1",
+"\u00a0Large Central Metro\u00a0",
+false
+],
+[
+"2",
+"\u00a0Large Fringe Metro\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medium Metro\u00a0",
+false
+],
+[
+"4",
+"\u00a0Small Metro\u00a0",
+false
+],
+[
+"5",
+"\u00a0Micropolitan (Nonmetro)\u00a0",
+false
+],
+[
+"6",
+"\u00a0NonCore (Nonmetro)\u00a0",
+false
+],
+[
+"9",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 8
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_age",
+"t": "radio",
+"v": "D176.V5",
+"c": true
+},
+{
+"n": "O_age",
+"t": "radio",
+"v": "D176.V51",
+"c": false
+},
+{
+"n": "O_age",
+"t": "radio",
+"v": "D176.V52",
+"c": false
+},
+{
+"n": "O_age",
+"t": "radio",
+"v": "D176.V6",
+"c": false
+},
+{
+"n": "V_D176.V5",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Ages\u00a0",
+true
+],
+[
+"1",
+"\u00a0< 1 year\u00a0",
+false
+],
+[
+"1-4",
+"\u00a01-4 years\u00a0",
+false
+],
+[
+"5-14",
+"\u00a05-14 years\u00a0",
+false
+],
+[
+"15-24",
+"\u00a015-24 years\u00a0",
+false
+],
+[
+"25-34",
+"\u00a025-34 years\u00a0",
+false
+],
+[
+"35-44",
+"\u00a035-44 years\u00a0",
+false
+],
+[
+"45-54",
+"\u00a045-54 years\u00a0",
+false
+],
+[
+"55-64",
+"\u00a055-64 years\u00a0",
+false
+],
+[
+"65-74",
+"\u00a065-74 years\u00a0",
+false
+],
+[
+"75-84",
+"\u00a075-84 years\u00a0",
+false
+],
+[
+"85+",
+"\u00a085+ years\u00a0",
+false
+],
+[
+"NS",
+"\u00a0Not Stated\u00a0",
+false
+]
+],
+"nopts": 13
+},
+{
+"n": "V_D176.V51",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Ages\u00a0",
+true
+],
+[
+"1",
+"\u00a0< 1 year\u00a0",
+false
+],
+[
+"1-4",
+"\u00a01-4 years\u00a0",
+false
+],
+[
+"5-9",
+"\u00a05-9 years\u00a0",
+false
+],
+[
+"10-14",
+"\u00a010-14 years\u00a0",
+false
+],
+[
+"15-19",
+"\u00a015-19 years\u00a0",
+false
+],
+[
+"20-24",
+"\u00a020-24 years\u00a0",
+false
+],
+[
+"25-29",
+"\u00a025-29 years\u00a0",
+false
+],
+[
+"30-34",
+"\u00a030-34 years\u00a0",
+false
+],
+[
+"35-39",
+"\u00a035-39 years\u00a0",
+false
+],
+[
+"40-44",
+"\u00a040-44 years\u00a0",
+false
+],
+[
+"45-49",
+"\u00a045-49 years\u00a0",
+false
+],
+[
+"50-54",
+"\u00a050-54 years\u00a0",
+false
+],
+[
+"55-59",
+"\u00a055-59 years\u00a0",
+false
+],
+[
+"60-64",
+"\u00a060-64 years \u00a0",
+false
+],
+[
+"65-69",
+"\u00a065-69 years\u00a0",
+false
+],
+[
+"70-74",
+"\u00a070-74 years\u00a0",
+false
+],
+[
+"75-79",
+"\u00a075-79 years\u00a0",
+false
+],
+[
+"80-84",
+"\u00a080-84 years\u00a0",
+false
+],
+[
+"85-89",
+"\u00a085-89 years\u00a0",
+false
+],
+[
+"90-94",
+"\u00a090-94 years\u00a0",
+false
+],
+[
+"95-99",
+"\u00a095-99 years\u00a0",
+false
+],
+[
+"100+",
+"\u00a0100+ years\u00a0",
+false
+],
+[
+"NS",
+"\u00a0Not Stated\u00a0",
+false
+]
+],
+"nopts": 24
+},
+{
+"n": "V_D176.V52",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Ages\u00a0",
+true
+],
+[
+"0",
+"\u00a0< 1 year\u00a0",
+false
+],
+[
+"1",
+"\u00a01 year\u00a0",
+false
+],
+[
+"2",
+"\u00a02 years\u00a0",
+false
+],
+[
+"3",
+"\u00a03 years\u00a0",
+false
+],
+[
+"4",
+"\u00a04 years\u00a0",
+false
+],
+[
+"5",
+"\u00a05 years\u00a0",
+false
+],
+[
+"6",
+"\u00a06 years\u00a0",
+false
+],
+[
+"7",
+"\u00a07 years\u00a0",
+false
+],
+[
+"8",
+"\u00a08 years\u00a0",
+false
+],
+[
+"9",
+"\u00a09 years\u00a0",
+false
+],
+[
+"10",
+"\u00a010 years\u00a0",
+false
+],
+[
+"11",
+"\u00a011 years\u00a0",
+false
+],
+[
+"12",
+"\u00a012 years\u00a0",
+false
+],
+[
+"13",
+"\u00a013 years\u00a0",
+false
+],
+[
+"14",
+"\u00a014 years\u00a0",
+false
+],
+[
+"15",
+"\u00a015 years\u00a0",
+false
+],
+[
+"16",
+"\u00a016 years\u00a0",
+false
+],
+[
+"17",
+"\u00a017 years\u00a0",
+false
+],
+[
+"18",
+"\u00a018 years\u00a0",
+false
+],
+[
+"19",
+"\u00a019 years\u00a0",
+false
+],
+[
+"20",
+"\u00a020 years\u00a0",
+false
+],
+[
+"21",
+"\u00a021 years\u00a0",
+false
+],
+[
+"22",
+"\u00a022 years\u00a0",
+false
+],
+[
+"23",
+"\u00a023 years\u00a0",
+false
+],
+[
+"24",
+"\u00a024 years\u00a0",
+false
+],
+[
+"25",
+"\u00a025 years\u00a0",
+false
+],
+[
+"26",
+"\u00a026 years\u00a0",
+false
+],
+[
+"27",
+"\u00a027 years\u00a0",
+false
+],
+[
+"28",
+"\u00a028 years\u00a0",
+false
+],
+[
+"29",
+"\u00a029 years\u00a0",
+false
+],
+[
+"30",
+"\u00a030 years\u00a0",
+false
+],
+[
+"31",
+"\u00a031 years\u00a0",
+false
+],
+[
+"32",
+"\u00a032 years\u00a0",
+false
+],
+[
+"33",
+"\u00a033 years\u00a0",
+false
+],
+[
+"34",
+"\u00a034 years\u00a0",
+false
+],
+[
+"35",
+"\u00a035 years\u00a0",
+false
+],
+[
+"36",
+"\u00a036 years\u00a0",
+false
+],
+[
+"37",
+"\u00a037 years\u00a0",
+false
+],
+[
+"38",
+"\u00a038 years\u00a0",
+false
+],
+[
+"39",
+"\u00a039 years\u00a0",
+false
+],
+[
+"40",
+"\u00a040 years\u00a0",
+false
+],
+[
+"41",
+"\u00a041 years\u00a0",
+false
+],
+[
+"42",
+"\u00a042 years\u00a0",
+false
+],
+[
+"43",
+"\u00a043 years\u00a0",
+false
+],
+[
+"44",
+"\u00a044 years\u00a0",
+false
+],
+[
+"45",
+"\u00a045 years\u00a0",
+false
+],
+[
+"46",
+"\u00a046 years\u00a0",
+false
+],
+[
+"47",
+"\u00a047 years\u00a0",
+false
+],
+[
+"48",
+"\u00a048 years\u00a0",
+false
+],
+[
+"49",
+"\u00a049 years\u00a0",
+false
+],
+[
+"50",
+"\u00a050 years\u00a0",
+false
+],
+[
+"51",
+"\u00a051 years\u00a0",
+false
+],
+[
+"52",
+"\u00a052 years\u00a0",
+false
+],
+[
+"53",
+"\u00a053 years\u00a0",
+false
+],
+[
+"54",
+"\u00a054 years\u00a0",
+false
+],
+[
+"55",
+"\u00a055 years\u00a0",
+false
+],
+[
+"56",
+"\u00a056 years\u00a0",
+false
+],
+[
+"57",
+"\u00a057 years\u00a0",
+false
+],
+[
+"58",
+"\u00a058 years\u00a0",
+false
+]
+],
+"nopts": 103
+},
+{
+"n": "V_D176.V6",
+"t": "select-multiple",
+"opts": [
+[
+"00",
+"\u00a0All Infant Ages\u00a0",
+true
+],
+[
+"1d",
+"\u00a0< 1 day\u00a0",
+false
+],
+[
+"1-6d",
+"\u00a01-6 days\u00a0",
+false
+],
+[
+"7-27d",
+"\u00a07-27 days\u00a0",
+false
+],
+[
+"28-364d",
+"\u00a028-364 days\u00a0",
+false
+]
+],
+"nopts": 5
+},
+{
+"n": "V_D176.V7",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Genders\u00a0",
+true
+],
+[
+"F",
+"\u00a0Female\u00a0",
+false
+],
+[
+"M",
+"\u00a0Male\u00a0",
+false
+]
+],
+"nopts": 3
+},
+{
+"n": "V_D176.V17",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Origins\u00a0",
+true
+],
+[
+"2135-2",
+"\u00a0Hispanic or Latino\u00a0",
+false
+],
+[
+"2186-2",
+"\u00a0Not Hispanic or Latino\u00a0",
+false
+],
+[
+"NS",
+"\u00a0Not Stated\u00a0",
+false
+]
+],
+"nopts": 4
+},
+{
+"n": "O_race",
+"t": "radio",
+"v": "D176.V42",
+"c": true
+},
+{
+"n": "O_race",
+"t": "radio",
+"v": "D176.V43",
+"c": false
+},
+{
+"n": "O_race",
+"t": "radio",
+"v": "D176.V44",
+"c": false
+},
+{
+"n": "V_D176.V42",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Races\u00a0",
+true
+],
+[
+"1002-5",
+"\u00a0American Indian or Alaska Native\u00a0",
+false
+],
+[
+"A",
+"\u00a0Asian\u00a0",
+false
+],
+[
+"2054-5",
+"\u00a0Black or African American\u00a0",
+false
+],
+[
+"NHOPI",
+"\u00a0Native Hawaiian or Other Pacific Islander\u00a0",
+false
+],
+[
+"2106-3",
+"\u00a0White\u00a0",
+false
+],
+[
+"M",
+"\u00a0More than one race\u00a0",
+false
+],
+[
+"999",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 8
+},
+{
+"n": "V_D176.V43",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Races\u00a0",
+true
+],
+[
+"1",
+"\u00a0White\u00a0",
+false
+],
+[
+"2",
+"\u00a0Black\u00a0",
+false
+],
+[
+"3",
+"\u00a0American Indian or Alaskan Native\u00a0",
+false
+],
+[
+"4",
+"\u00a0Asian Indian\u00a0",
+false
+],
+[
+"5",
+"\u00a0Chinese\u00a0",
+false
+],
+[
+"6",
+"\u00a0Filipino\u00a0",
+false
+],
+[
+"7",
+"\u00a0Japanese\u00a0",
+false
+],
+[
+"8",
+"\u00a0Korean\u00a0",
+false
+],
+[
+"9",
+"\u00a0Vietnamese\u00a0",
+false
+],
+[
+"10",
+"\u00a0Other Asian\u00a0",
+false
+],
+[
+"11",
+"\u00a0Hawaiian\u00a0",
+false
+],
+[
+"12",
+"\u00a0Guamanian\u00a0",
+false
+],
+[
+"13",
+"\u00a0Samoan\u00a0",
+false
+],
+[
+"14",
+"\u00a0Other Pacific Islander\u00a0",
+false
+],
+[
+"15",
+"\u00a0More than one race\u00a0",
+false
+],
+[
+"999",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 17
+},
+{
+"n": "V_D176.V44",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Races\u00a0",
+true
+],
+[
+"1",
+"\u00a0White (only)\u00a0",
+false
+],
+[
+"2",
+"\u00a0Black (only)\u00a0",
+false
+],
+[
+"3",
+"\u00a0AIAN (American Indian or Alaskan Native) (only)\u00a0",
+false
+],
+[
+"4",
+"\u00a0Asian (only)\u00a0",
+false
+],
+[
+"5",
+"\u00a0NHOPI (Native Hawaiian or Other Pacific Islander) (only)\u00a0",
+false
+],
+[
+"6",
+"\u00a0Black and White\u00a0",
+false
+],
+[
+"7",
+"\u00a0Black and AIAN\u00a0",
+false
+],
+[
+"8",
+"\u00a0Black and Asian\u00a0",
+false
+],
+[
+"9",
+"\u00a0Black and NHOPI\u00a0",
+false
+],
+[
+"10",
+"\u00a0AIAN and White\u00a0",
+false
+],
+[
+"11",
+"\u00a0AIAN and Asian\u00a0",
+false
+],
+[
+"12",
+"\u00a0AIAN and NHOPI\u00a0",
+false
+],
+[
+"13",
+"\u00a0Asian and White\u00a0",
+false
+],
+[
+"14",
+"\u00a0Asian and NHOPI\u00a0",
+false
+],
+[
+"15",
+"\u00a0NHOPI and White\u00a0",
+false
+],
+[
+"16",
+"\u00a0Black, AIAN, and White\u00a0",
+false
+],
+[
+"17",
+"\u00a0Black, AIAN, and Asian\u00a0",
+false
+],
+[
+"18",
+"\u00a0Black, AIAN, and NHOPI\u00a0",
+false
+],
+[
+"19",
+"\u00a0Black, Asian, and White\u00a0",
+false
+],
+[
+"20",
+"\u00a0Black, Asian, and NHOPI\u00a0",
+false
+],
+[
+"21",
+"\u00a0Black, NHOPI, and White\u00a0",
+false
+],
+[
+"22",
+"\u00a0AIAN, Asian, and White\u00a0",
+false
+],
+[
+"23",
+"\u00a0AIAN, NHOPI, and White\u00a0",
+false
+],
+[
+"24",
+"\u00a0AIAN, Asian, and NHOPI\u00a0",
+false
+],
+[
+"25",
+"\u00a0Asian, NHOPI, and White\u00a0",
+false
+],
+[
+"26",
+"\u00a0Black, AIAN, Asian, and White\u00a0",
+false
+],
+[
+"27",
+"\u00a0Black, AIAN, Asian, and NHOPI\u00a0",
+false
+],
+[
+"28",
+"\u00a0Black, AIAN, NHOPI, and White\u00a0",
+false
+],
+[
+"29",
+"\u00a0Black, Asian, NHOPI, and White\u00a0",
+false
+],
+[
+"30",
+"\u00a0AIAN, Asian, NHOPI, and White\u00a0",
+false
+],
+[
+"31",
+"\u00a0Black, AIAN, Asian, NHOPI, and White\u00a0",
+false
+],
+[
+"999",
+"\u00a0Not Available\u00a0",
+false
+]
+],
+"nopts": 33
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_dates",
+"t": "radio",
+"v": "YEAR",
+"c": true
+},
+{
+"n": "O_dates",
+"t": "radio",
+"v": "MMWR",
+"c": false
+},
+{
+"n": "finder-stage-D176.V1",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V1_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V1",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V1-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V1-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V1",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(All Dates)",
+true
+],
+[
+"2018",
+"+\u00a02018\u00a0\u00a0(2018)\u00a0\u00a0",
+false
+],
+[
+"2019",
+"+\u00a02019\u00a0\u00a0(2019)\u00a0\u00a0",
+false
+],
+[
+"2020",
+"+\u00a02020\u00a0\u00a0(2020)\u00a0\u00a0",
+false
+],
+[
+"2021",
+"+\u00a02021\u00a0\u00a0(2021)\u00a0\u00a0",
+false
+],
+[
+"2022",
+"+\u00a02022\u00a0\u00a0(2022)\u00a0\u00a0",
+false
+],
+[
+"2023",
+"+\u00a02023\u00a0\u00a0(2023)\u00a0\u00a0",
+false
+],
+[
+"2024",
+"+\u00a02024\u00a0\u00a0(2024)\u00a0\u00a0",
+false
+],
+[
+"2025",
+"+\u00a02025\u00a0\u00a0(2025 (provisional))\u00a0\u00a0",
+false
+],
+[
+"2026",
+"+\u00a02026\u00a0\u00a0(2026 (provisional and partial))\u00a0\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "I_D176.V1",
+"t": "textarea",
+"v": "*All* (All Dates)\n"
+},
+{
+"n": "finder-action-D176.V1-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V1-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V1-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V100",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V100_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V100",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V100-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V100-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V100",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(All Dates)",
+true
+],
+[
+"2018",
+"+\u00a02018\u00a0\u00a0(2018)\u00a0\u00a0",
+false
+],
+[
+"2019",
+"+\u00a02019\u00a0\u00a0(2019)\u00a0\u00a0",
+false
+],
+[
+"2020",
+"+\u00a02020\u00a0\u00a0(2020)\u00a0\u00a0",
+false
+],
+[
+"2021",
+"+\u00a02021\u00a0\u00a0(2021)\u00a0\u00a0",
+false
+],
+[
+"2022",
+"+\u00a02022\u00a0\u00a0(2022)\u00a0\u00a0",
+false
+],
+[
+"2023",
+"+\u00a02023\u00a0\u00a0(2023)\u00a0\u00a0",
+false
+],
+[
+"2024",
+"+\u00a02024\u00a0\u00a0(2024)\u00a0\u00a0",
+false
+],
+[
+"2025",
+"+\u00a02025\u00a0\u00a0(2025 (provisional))\u00a0\u00a0",
+false
+],
+[
+"2026",
+"+\u00a02026\u00a0\u00a0(2026 (provisional and partial))\u00a0\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "I_D176.V100",
+"t": "textarea",
+"v": "*All* (All Dates)\n"
+},
+{
+"n": "finder-action-D176.V100-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V100-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V100-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "V_D176.V20",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Values\u00a0",
+true
+],
+[
+"N",
+"\u00a0No\u00a0",
+false
+],
+[
+"Y",
+"\u00a0Yes\u00a0",
+false
+],
+[
+"U",
+"\u00a0Unknown\u00a0",
+false
+]
+],
+"nopts": 4
+},
+{
+"n": "V_D176.V21",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Places\u00a0",
+true
+],
+[
+"1",
+"\u00a0Medical Facility - Inpatient\u00a0",
+false
+],
+[
+"2",
+"\u00a0Medical Facility - Outpatient or ER\u00a0",
+false
+],
+[
+"3",
+"\u00a0Medical Facility - Dead on Arrival\u00a0",
+false
+],
+[
+"10",
+"\u00a0Medical Facility - Status unknown\u00a0",
+false
+],
+[
+"4",
+"\u00a0Decedent's home\u00a0",
+false
+],
+[
+"5",
+"\u00a0Hospice facility\u00a0",
+false
+],
+[
+"6",
+"\u00a0Nursing home/long term care\u00a0",
+false
+],
+[
+"7",
+"\u00a0Other\u00a0",
+false
+],
+[
+"9",
+"\u00a0Place of death unknown\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_ucd",
+"t": "radio",
+"v": "D176.V2",
+"c": true
+},
+{
+"n": "O_ucd",
+"t": "radio",
+"v": "D176.V12",
+"c": false
+},
+{
+"n": "O_ucd",
+"t": "radio",
+"v": "D176.V25",
+"c": false
+},
+{
+"n": "O_ucd",
+"t": "radio",
+"v": "D176.V4",
+"c": false
+},
+{
+"n": "O_ucd",
+"t": "radio",
+"v": "D176.V22",
+"c": false
+},
+{
+"n": "finder-stage-D176.V2",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V2_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V2",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V2-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V2-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V2",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(All Causes of Death)",
+true
+],
+[
+"A00-B99",
+"+\u00a0A00-B99\u00a0\u00a0(Certain infectious and parasitic diseases)\u00a0\u00a0",
+false
+],
+[
+"C00-D48",
+"+\u00a0C00-D48\u00a0\u00a0(Neoplasms)\u00a0\u00a0",
+false
+],
+[
+"D50-D89",
+"+\u00a0D50-D89\u00a0\u00a0(Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism)\u00a0\u00a0",
+false
+],
+[
+"E00-E88",
+"+\u00a0E00-E88\u00a0\u00a0(Endocrine, nutritional and metabolic diseases)\u00a0\u00a0",
+false
+],
+[
+"F01-F99",
+"+\u00a0F01-F99\u00a0\u00a0(Mental and behavioural disorders)\u00a0\u00a0",
+false
+],
+[
+"G00-G98",
+"+\u00a0G00-G98\u00a0\u00a0(Diseases of the nervous system)\u00a0\u00a0",
+false
+],
+[
+"H00-H57",
+"+\u00a0H00-H57\u00a0\u00a0(Diseases of the eye and adnexa)\u00a0\u00a0",
+false
+],
+[
+"H60-H93",
+"+\u00a0H60-H93\u00a0\u00a0(Diseases of the ear and mastoid process)\u00a0\u00a0",
+false
+],
+[
+"I00-I99",
+"+\u00a0I00-I99\u00a0\u00a0(Diseases of the circulatory system)\u00a0\u00a0",
+false
+],
+[
+"J00-J98",
+"+\u00a0J00-J98\u00a0\u00a0(Diseases of the respiratory system)\u00a0\u00a0",
+false
+],
+[
+"K00-K92",
+"+\u00a0K00-K92\u00a0\u00a0(Diseases of the digestive system)\u00a0\u00a0",
+false
+],
+[
+"L00-L98",
+"+\u00a0L00-L98\u00a0\u00a0(Diseases of the skin and subcutaneous tissue)\u00a0\u00a0",
+false
+],
+[
+"M00-M99",
+"+\u00a0M00-M99\u00a0\u00a0(Diseases of the musculoskeletal system and connective tissue)\u00a0\u00a0",
+false
+],
+[
+"N00-N98",
+"+\u00a0N00-N98\u00a0\u00a0(Diseases of the genitourinary system)\u00a0\u00a0",
+false
+],
+[
+"O00-O99",
+"+\u00a0O00-O99\u00a0\u00a0(Pregnancy, childbirth and the puerperium)\u00a0\u00a0",
+false
+],
+[
+"P00-P96",
+"+\u00a0P00-P96\u00a0\u00a0(Certain conditions originating in the perinatal period)\u00a0\u00a0",
+false
+],
+[
+"Q00-Q99",
+"+\u00a0Q00-Q99\u00a0\u00a0(Congenital malformations, deformations and chromosomal abnormalities)\u00a0\u00a0",
+false
+],
+[
+"R00-R99",
+"+\u00a0R00-R99\u00a0\u00a0(Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified)\u00a0\u00a0",
+false
+],
+[
+"U00-U99",
+"+\u00a0U00-U99\u00a0\u00a0(Codes for special purposes)\u00a0\u00a0",
+false
+],
+[
+"V01-Y89",
+"+\u00a0V01-Y89\u00a0\u00a0(External causes of morbidity and mortality)\u00a0\u00a0",
+false
+],
+[
+"999--999",
+"+\u00a0999--999\u00a0\u00a0(Data not shown due to 6 month lag to account for delays in death certificate completion for certain causes of death.)\u00a0\u00a0",
+false
+]
+],
+"nopts": 22
+},
+{
+"n": "I_D176.V2",
+"t": "textarea",
+"v": "*All* (All Causes of Death)\n"
+},
+{
+"n": "finder-action-D176.V2-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V2-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V2-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V2-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "V_D176.V4",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"GR113-001",
+"\u00a0#Salmonella infections (A01-A02)\u00a0",
+false
+],
+[
+"GR113-002",
+"\u00a0#Shigellosis and amebiasis (A03,A06)\u00a0",
+false
+],
+[
+"GR113-003",
+"\u00a0Certain other intestinal infections (A04,A07-A09)\u00a0",
+false
+],
+[
+"GR113-004",
+"\u00a0#Tuberculosis (A16-A19)\u00a0",
+false
+],
+[
+"GR113-005",
+"\u00a0\u00a0\u00a0\u00a0Respiratory tuberculosis (A16)\u00a0",
+false
+],
+[
+"GR113-006",
+"\u00a0\u00a0\u00a0\u00a0Other tuberculosis (A17-A19)\u00a0",
+false
+],
+[
+"GR113-007",
+"\u00a0#Whooping cough (A37)\u00a0",
+false
+],
+[
+"GR113-008",
+"\u00a0#Scarlet fever and erysipelas (A38,A46)\u00a0",
+false
+],
+[
+"GR113-009",
+"\u00a0#Meningococcal infection (A39)\u00a0",
+false
+],
+[
+"GR113-010",
+"\u00a0#Septicemia (A40-A41)\u00a0",
+false
+],
+[
+"GR113-011",
+"\u00a0#Syphilis (A50-A53)\u00a0",
+false
+],
+[
+"GR113-012",
+"\u00a0#Acute poliomyelitis (A80)\u00a0",
+false
+],
+[
+"GR113-013",
+"\u00a0#Arthropod-borne viral encephalitis (A83-A84,A85.2)\u00a0",
+false
+],
+[
+"GR113-014",
+"\u00a0#Measles (B05)\u00a0",
+false
+],
+[
+"GR113-015",
+"\u00a0#Viral hepatitis (B15-B19)\u00a0",
+false
+],
+[
+"GR113-016",
+"\u00a0#Human immunodeficiency virus (HIV) disease (B20-B24)\u00a0",
+false
+],
+[
+"GR113-017",
+"\u00a0#Malaria (B50-B54)\u00a0",
+false
+],
+[
+"GR113-018",
+"\u00a0Other and unspecified infectious and parasitic diseases and their sequelae (A00,A05,A20-A36,A42-A44,A48-A49,A54-A79,A81-A82,A85.0-A85.1,A85.8,A86-B04,B06-B09,B25-B49,B55-B99,U07.1)\u00a0",
+false
+],
+[
+"GR113-019",
+"\u00a0#Malignant neoplasms (C00-C97)\u00a0",
+false
+],
+[
+"GR113-020",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of lip, oral cavity and pharynx (C00-C14)\u00a0",
+false
+],
+[
+"GR113-021",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of esophagus (C15)\u00a0",
+false
+],
+[
+"GR113-022",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of stomach (C16)\u00a0",
+false
+],
+[
+"GR113-023",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of colon, rectum and anus (C18-C21)\u00a0",
+false
+],
+[
+"GR113-024",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of liver and intrahepatic bile ducts (C22)\u00a0",
+false
+],
+[
+"GR113-025",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of pancreas (C25)\u00a0",
+false
+],
+[
+"GR113-026",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of larynx (C32)\u00a0",
+false
+],
+[
+"GR113-027",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of trachea, bronchus and lung (C33-C34)\u00a0",
+false
+],
+[
+"GR113-028",
+"\u00a0\u00a0\u00a0\u00a0Malignant melanoma of skin (C43)\u00a0",
+false
+],
+[
+"GR113-029",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of breast (C50)\u00a0",
+false
+],
+[
+"GR113-030",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of cervix uteri (C53)\u00a0",
+false
+],
+[
+"GR113-031",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of corpus uteri and uterus, part unspecified (C54-C55)\u00a0",
+false
+],
+[
+"GR113-032",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of ovary (C56)\u00a0",
+false
+],
+[
+"GR113-033",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of prostate (C61)\u00a0",
+false
+],
+[
+"GR113-034",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of kidney and renal pelvis (C64-C65)\u00a0",
+false
+],
+[
+"GR113-035",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of bladder (C67)\u00a0",
+false
+],
+[
+"GR113-036",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of meninges, brain and other parts of central nervous system (C70-C72)\u00a0",
+false
+],
+[
+"GR113-037",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)\u00a0",
+false
+],
+[
+"GR113-038",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hodgkin disease (C81)\u00a0",
+false
+],
+[
+"GR113-039",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Non-Hodgkin lymphoma (C82-C85)\u00a0",
+false
+],
+[
+"GR113-040",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Leukemia (C91-C95)\u00a0",
+false
+],
+[
+"GR113-041",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Multiple myeloma and immunoproliferative neoplasms (C88,C90)\u00a0",
+false
+],
+[
+"GR113-042",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified malignant neoplasms of lymphoid, hematopoietic and related tissue (C96)\u00a0",
+false
+],
+[
+"GR113-043",
+"\u00a0\u00a0\u00a0\u00a0All other and unspecified malignant neoplasms (C17,C23-C24,C26-C31,C37-C41,C44-C49,C51-C52,C57-C60,C62-C63,C66,C68-C69,C73-C80,C97)\u00a0",
+false
+],
+[
+"GR113-044",
+"\u00a0#In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)\u00a0",
+false
+],
+[
+"GR113-045",
+"\u00a0#Anemias (D50-D64)\u00a0",
+false
+],
+[
+"GR113-046",
+"\u00a0#Diabetes mellitus (E10-E14)\u00a0",
+false
+],
+[
+"GR113-047",
+"\u00a0#Nutritional deficiencies (E40-E64)\u00a0",
+false
+],
+[
+"GR113-048",
+"\u00a0\u00a0\u00a0\u00a0Malnutrition (E40-E46)\u00a0",
+false
+],
+[
+"GR113-049",
+"\u00a0\u00a0\u00a0\u00a0Other nutritional deficiencies (E50-E64)\u00a0",
+false
+],
+[
+"GR113-050",
+"\u00a0#Meningitis (G00,G03)\u00a0",
+false
+],
+[
+"GR113-051",
+"\u00a0#Parkinson disease (G20-G21)\u00a0",
+false
+],
+[
+"GR113-052",
+"\u00a0#Alzheimer disease (G30)\u00a0",
+false
+],
+[
+"GR113-053",
+"\u00a0Major cardiovascular diseases (I00-I78)\u00a0",
+false
+],
+[
+"GR113-054",
+"\u00a0\u00a0\u00a0\u00a0#Diseases of heart (I00-I09,I11,I13,I20-I51)\u00a0",
+false
+],
+[
+"GR113-055",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Acute rheumatic fever and chronic rheumatic heart diseases (I00-I09)\u00a0",
+false
+],
+[
+"GR113-056",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hypertensive heart disease (I11)\u00a0",
+false
+],
+[
+"GR113-057",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hypertensive heart and renal disease (I13)\u00a0",
+false
+],
+[
+"GR113-058",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Ischemic heart diseases (I20-I25)\u00a0",
+false
+],
+[
+"GR113-059",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Acute myocardial infarction (I21-I22)\u00a0",
+false
+]
+],
+"nopts": 139
+},
+{
+"n": "V_D176.V12",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"GR130-001",
+"\u00a0Certain infectious and parasitic diseases (A00-B99,U07.1)\u00a0",
+false
+],
+[
+"GR130-002",
+"\u00a0\u00a0\u00a0\u00a0Certain intestinal infectious diseases (A00-A08)\u00a0",
+false
+],
+[
+"GR130-003",
+"\u00a0\u00a0\u00a0\u00a0#Diarrhea and gastroenteritis of infectious origin (A09)\u00a0",
+false
+],
+[
+"GR130-004",
+"\u00a0\u00a0\u00a0\u00a0#Tuberculosis (A16-A19)\u00a0",
+false
+],
+[
+"GR130-005",
+"\u00a0\u00a0\u00a0\u00a0#Tetanus (A33,A35)\u00a0",
+false
+],
+[
+"GR130-006",
+"\u00a0\u00a0\u00a0\u00a0#Diphtheria (A36)\u00a0",
+false
+],
+[
+"GR130-007",
+"\u00a0\u00a0\u00a0\u00a0#Whooping cough (A37)\u00a0",
+false
+],
+[
+"GR130-008",
+"\u00a0\u00a0\u00a0\u00a0#Meningococcal infection (A39)\u00a0",
+false
+],
+[
+"GR130-009",
+"\u00a0\u00a0\u00a0\u00a0#Septicemia (A40-A41)\u00a0",
+false
+],
+[
+"GR130-010",
+"\u00a0\u00a0\u00a0\u00a0#Congenital syphilis (A50)\u00a0",
+false
+],
+[
+"GR130-011",
+"\u00a0\u00a0\u00a0\u00a0#Gonococcal infection (A54)\u00a0",
+false
+],
+[
+"GR130-012",
+"\u00a0\u00a0\u00a0\u00a0Viral diseases (A80-B34,U07.1)\u00a0",
+false
+],
+[
+"GR130-013",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0#Acute poliomyelitis (A80)\u00a0",
+false
+],
+[
+"GR130-014",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0#Varicella (chickenpox) (B01)\u00a0",
+false
+],
+[
+"GR130-015",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0#Measles (B05)\u00a0",
+false
+],
+[
+"GR130-016",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0#Human immunodeficiency virus (HIV) disease (B20-B24)\u00a0",
+false
+],
+[
+"GR130-017",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0#Mumps (B26)\u00a0",
+false
+],
+[
+"GR130-018",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified viral diseases (A81-B00,B02-B04,B06-B19,B25,B27-B34,U07.1)\u00a0",
+false
+],
+[
+"GR130-019",
+"\u00a0\u00a0\u00a0\u00a0#Candidiasis (B37)\u00a0",
+false
+],
+[
+"GR130-020",
+"\u00a0\u00a0\u00a0\u00a0#Malaria (B50-B54)\u00a0",
+false
+],
+[
+"GR130-021",
+"\u00a0\u00a0\u00a0\u00a0#Pneumocystosis (B59)\u00a0",
+false
+],
+[
+"GR130-022",
+"\u00a0\u00a0\u00a0\u00a0All other and unspecified infectious and parasitic diseases (A20-A32,A38,A42-A49,A51-A53,A55-A79,B35-B36,B38-B49,B55-B58,B60-B99)\u00a0",
+false
+],
+[
+"GR130-023",
+"\u00a0Neoplasms (C00-D48)\u00a0",
+false
+],
+[
+"GR130-024",
+"\u00a0\u00a0\u00a0\u00a0#Malignant neoplasms (C00-C97)\u00a0",
+false
+],
+[
+"GR130-025",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hodgkin disease and non-Hodgkin lymphomas (C81-C85)\u00a0",
+false
+],
+[
+"GR130-026",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Leukemia (C91-C95)\u00a0",
+false
+],
+[
+"GR130-027",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified malignant neoplasms (C00-C80,C88,C90,C96-C97)\u00a0",
+false
+],
+[
+"GR130-028",
+"\u00a0\u00a0\u00a0\u00a0#In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)\u00a0",
+false
+],
+[
+"GR130-029",
+"\u00a0#Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)\u00a0",
+false
+],
+[
+"GR130-030",
+"\u00a0\u00a0\u00a0\u00a0Anemias (D50-D64)\u00a0",
+false
+],
+[
+"GR130-031",
+"\u00a0\u00a0\u00a0\u00a0Hemorrhagic conditions and other diseases of blood and blood-forming organs (D65-D76)\u00a0",
+false
+],
+[
+"GR130-032",
+"\u00a0\u00a0\u00a0\u00a0Certain disorders involving the immune mechanism (D80-D89)\u00a0",
+false
+],
+[
+"GR130-033",
+"\u00a0Endocrine, nutritional and metabolic diseases (E00-E88)\u00a0",
+false
+],
+[
+"GR130-034",
+"\u00a0\u00a0\u00a0\u00a0#Short stature, not elsewhere classified (E34.3)\u00a0",
+false
+],
+[
+"GR130-035",
+"\u00a0\u00a0\u00a0\u00a0#Nutritional deficiencies (E40-E64)\u00a0",
+false
+],
+[
+"GR130-036",
+"\u00a0\u00a0\u00a0\u00a0#Cystic fibrosis (E84)\u00a0",
+false
+],
+[
+"GR130-037",
+"\u00a0\u00a0\u00a0\u00a0#Volume depletion, disorders of fluid, electrolyte and acid-base balance (E86-E87)\u00a0",
+false
+],
+[
+"GR130-038",
+"\u00a0\u00a0\u00a0\u00a0All other endocrine, nutritional and metabolic diseases (E00-E32,E34.0-E34.2,E34.4-E34.9,E65-E83,E85,E88)\u00a0",
+false
+],
+[
+"GR130-039",
+"\u00a0Diseases of the nervous system (G00-G98)\u00a0",
+false
+],
+[
+"GR130-040",
+"\u00a0\u00a0\u00a0\u00a0#Meningitis (G00,G03)\u00a0",
+false
+],
+[
+"GR130-041",
+"\u00a0\u00a0\u00a0\u00a0#Infantile spinal muscular atrophy, type I (Werdnig-Hoffman) (G12.0)\u00a0",
+false
+],
+[
+"GR130-042",
+"\u00a0\u00a0\u00a0\u00a0#Infantile cerebral palsy (G80)\u00a0",
+false
+],
+[
+"GR130-043",
+"\u00a0\u00a0\u00a0\u00a0#Anoxic brain damage, not elsewhere classified (G93.1)\u00a0",
+false
+],
+[
+"GR130-044",
+"\u00a0\u00a0\u00a0\u00a0Other diseases of nervous system (G04,G06-G11,G12.1-G12.9,G20-G72,G81-G92,G93.0,G93.2-G93.9,G95-G98)\u00a0",
+false
+],
+[
+"GR130-045",
+"\u00a0#Diseases of the ear and mastoid process (H60-H93)\u00a0",
+false
+],
+[
+"GR130-046",
+"\u00a0#Diseases of the circulatory system (I00-I99)\u00a0",
+false
+],
+[
+"GR130-047",
+"\u00a0\u00a0\u00a0\u00a0Pulmonary heart disease and diseases of pulmonary circulation (I26-I28)\u00a0",
+false
+],
+[
+"GR130-048",
+"\u00a0\u00a0\u00a0\u00a0Pericarditis, endocarditis and myocarditis (I30,I33,I40)\u00a0",
+false
+],
+[
+"GR130-049",
+"\u00a0\u00a0\u00a0\u00a0Cardiomyopathy (I42)\u00a0",
+false
+],
+[
+"GR130-050",
+"\u00a0\u00a0\u00a0\u00a0Cardiac arrest (I46)\u00a0",
+false
+],
+[
+"GR130-051",
+"\u00a0\u00a0\u00a0\u00a0Cerebrovascular diseases (I60-I69)\u00a0",
+false
+],
+[
+"GR130-052",
+"\u00a0\u00a0\u00a0\u00a0All other diseases of circulatory system (I00-I25,I31,I34-I38,I44-I45,I47-I51,I70-I99)\u00a0",
+false
+],
+[
+"GR130-053",
+"\u00a0Diseases of the respiratory system (J00-J98,U04)\u00a0",
+false
+],
+[
+"GR130-054",
+"\u00a0\u00a0\u00a0\u00a0#Acute upper respiratory infections (J00-J06)\u00a0",
+false
+],
+[
+"GR130-055",
+"\u00a0\u00a0\u00a0\u00a0#Influenza and pneumonia (J09-J18)\u00a0",
+false
+],
+[
+"GR130-056",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Influenza (J09-J11)\u00a0",
+false
+],
+[
+"GR130-057",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Pneumonia (J12-J18)\u00a0",
+false
+],
+[
+"GR130-058",
+"\u00a0\u00a0\u00a0\u00a0#Acute bronchitis and acute bronchiolitis (J20-J21)\u00a0",
+false
+],
+[
+"GR130-059",
+"\u00a0\u00a0\u00a0\u00a0#Bronchitis, chronic and unspecified (J40-J42)\u00a0",
+false
+]
+],
+"nopts": 160
+},
+{
+"n": "V_D176.V22",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"1",
+"\u00a0Unintentional\u00a0",
+false
+],
+[
+"2",
+"\u00a0Suicide\u00a0",
+false
+],
+[
+"3",
+"\u00a0Homicide\u00a0",
+false
+],
+[
+"4",
+"\u00a0Undetermined \u00a0",
+false
+],
+[
+"5",
+"\u00a0Legal Intervention / Operations of War\u00a0",
+false
+],
+[
+"9",
+"\u00a0Non-Injury, no intent classified\u00a0",
+false
+]
+],
+"nopts": 7
+},
+{
+"n": "V_D176.V23",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"GRINJ-001",
+"\u00a0Cut/Pierce\u00a0",
+false
+],
+[
+"GRINJ-002",
+"\u00a0Drowning\u00a0",
+false
+],
+[
+"GRINJ-003",
+"\u00a0Fall\u00a0",
+false
+],
+[
+"GRINJ-004",
+"\u00a0Fire/Flame\u00a0",
+false
+],
+[
+"GRINJ-005",
+"\u00a0Hot object/Substance\u00a0",
+false
+],
+[
+"GRINJ-006",
+"\u00a0Firearm\u00a0",
+false
+],
+[
+"GRINJ-007",
+"\u00a0Machinery\u00a0",
+false
+],
+[
+"GRINJ-008",
+"\u00a0Motor Vehicle Traffic\u00a0",
+false
+],
+[
+"GRINJ-009",
+"\u00a0Other Pedal cyclist\u00a0",
+false
+],
+[
+"GRINJ-010",
+"\u00a0Other Pedestrian\u00a0",
+false
+],
+[
+"GRINJ-011",
+"\u00a0Other land transport\u00a0",
+false
+],
+[
+"GRINJ-012",
+"\u00a0Other transport\u00a0",
+false
+],
+[
+"GRINJ-013",
+"\u00a0Natural/Environmental\u00a0",
+false
+],
+[
+"GRINJ-014",
+"\u00a0Overexertion\u00a0",
+false
+],
+[
+"GRINJ-015",
+"\u00a0Poisoning\u00a0",
+false
+],
+[
+"GRINJ-016",
+"\u00a0Struck by or against\u00a0",
+false
+],
+[
+"GRINJ-017",
+"\u00a0Suffocation\u00a0",
+false
+],
+[
+"GRINJ-018",
+"\u00a0Other specified, classifiable Injury\u00a0",
+false
+],
+[
+"GRINJ-019",
+"\u00a0Other specified, not elsewhere classified Injury\u00a0",
+false
+],
+[
+"GRINJ-020",
+"\u00a0Unspecified Injury\u00a0",
+false
+],
+[
+"GR113 001-003",
+"\u00a0Non-Injury: Intestinal infections\u00a0",
+false
+],
+[
+"GR113 005-006",
+"\u00a0Non-Injury: Tuberculosis\u00a0",
+false
+],
+[
+"GR113-007",
+"\u00a0Non-Injury: Whooping cough\u00a0",
+false
+],
+[
+"GR113-008",
+"\u00a0Non-Injury: Scarlet fever and erysipelas\u00a0",
+false
+],
+[
+"GR113-009",
+"\u00a0Non-Injury: Meningococcal infection\u00a0",
+false
+],
+[
+"GR113-010",
+"\u00a0Non-Injury: Septicemia\u00a0",
+false
+],
+[
+"GR113-011",
+"\u00a0Non-Injury: Syphilis\u00a0",
+false
+],
+[
+"GR113-012",
+"\u00a0Non-Injury: Acute poliomyelitis\u00a0",
+false
+],
+[
+"GR113-013",
+"\u00a0Non-Injury: Arthropod-borne viral encephalitis\u00a0",
+false
+],
+[
+"GR113-014",
+"\u00a0Non-Injury: Measles\u00a0",
+false
+],
+[
+"GR113-015",
+"\u00a0Non-Injury: Viral hepatitis\u00a0",
+false
+],
+[
+"GR113-016",
+"\u00a0Non-Injury: Human immunodeficiency virus (HIV) disease\u00a0",
+false
+],
+[
+"GR113-017",
+"\u00a0Non-Injury: Malaria\u00a0",
+false
+],
+[
+"GR113-018",
+"\u00a0Non-Injury: Other and unspecified infectious and parasitic diseases and their sequelae\u00a0",
+false
+],
+[
+"GR113 020-043",
+"\u00a0Non-Injury: Malignant neoplasms (Cancers)\u00a0",
+false
+],
+[
+"GR113-044",
+"\u00a0Non-Injury: In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior\u00a0",
+false
+],
+[
+"GR113-045",
+"\u00a0Non-Injury: Anemias\u00a0",
+false
+],
+[
+"GR113-046",
+"\u00a0Non-Injury: Diabetes mellitus\u00a0",
+false
+],
+[
+"GR113 048-049",
+"\u00a0Non-Injury: Nutritional Deficiencies\u00a0",
+false
+],
+[
+"GR113-050",
+"\u00a0Non-Injury: Meningitis\u00a0",
+false
+],
+[
+"GR113-051",
+"\u00a0Non-Injury: Parkinsons disease\u00a0",
+false
+],
+[
+"GR113-052",
+"\u00a0Non-Injury: Alzheimers disease\u00a0",
+false
+],
+[
+"GR113 055-068",
+"\u00a0Non-Injury: Diseases of Heart\u00a0",
+false
+],
+[
+"GR113-069",
+"\u00a0Non-Injury: Essential (primary) hypertension and hypertensive renal disease\u00a0",
+false
+],
+[
+"GR113-070",
+"\u00a0Non-Injury: Cerebrovascular diseases, including stroke\u00a0",
+false
+],
+[
+"GR113-071",
+"\u00a0Non-Injury: Atherosclerosis\u00a0",
+false
+],
+[
+"GR113 073-074",
+"\u00a0Non-Injury: Other diseases of the circulatory system\u00a0",
+false
+],
+[
+"GR113-075",
+"\u00a0Non-Injury: Other disorders of circulatory system\u00a0",
+false
+],
+[
+"GR113 077-078",
+"\u00a0Non-Injury: Influenza & Pneumonia\u00a0",
+false
+],
+[
+"GR113 079",
+"\u00a0Non-Injury: Other acute lower respiratory infections\u00a0",
+false
+],
+[
+"GR113 082",
+"\u00a0Non-Injury: Chronic lower respiratory diseases\u00a0",
+false
+],
+[
+"GR113-087",
+"\u00a0Non-Injury: Pneumoconioses and chemical effects\u00a0",
+false
+],
+[
+"GR113-088",
+"\u00a0Non-Injury: Pneumonitis due to solids and liquids\u00a0",
+false
+],
+[
+"GR113-089",
+"\u00a0Non-Injury: Other diseases of respiratory system\u00a0",
+false
+],
+[
+"GR113-090",
+"\u00a0Non-Injury: Peptic ulcer\u00a0",
+false
+],
+[
+"GR113-091",
+"\u00a0Non-Injury: Diseases of appendix\u00a0",
+false
+],
+[
+"GR113-092",
+"\u00a0Non-Injury: Hernia\u00a0",
+false
+],
+[
+"GR113 093",
+"\u00a0Non-Injury: Chronic liver disease and cirrhosis\u00a0",
+false
+],
+[
+"GR113-096",
+"\u00a0Non-Injury: Cholelithiasis and other disorders of gallbladder\u00a0",
+false
+]
+],
+"nopts": 71
+},
+{
+"n": "finder-stage-D176.V25",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V25_fmode",
+"t": "hidden",
+"v": "freg"
+},
+{
+"n": "V_D176.V25",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V25-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V25-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V25",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0All Causes of Death",
+true
+],
+[
+"D",
+"-\u00a0\u00a0Drug-induced causes\u00a0\u00a0",
+false
+],
+[
+"D1",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Drug poisonings (overdose) Unintentional (X40-X44)\u00a0\u00a0",
+false
+],
+[
+"D2",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Drug poisonings (overdose) Suicide (X60-X64)\u00a0\u00a0",
+false
+],
+[
+"D3",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Drug poisonings (overdose) Homicide (X85)\u00a0\u00a0",
+false
+],
+[
+"D4",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Drug poisonings (overdose) Undetermined (Y10-Y14)\u00a0\u00a0",
+false
+],
+[
+"D9",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0All other drug-induced causes\u00a0\u00a0",
+false
+],
+[
+"A",
+"+\u00a0Alcohol-induced causes\u00a0\u00a0",
+false
+],
+[
+"O",
+"+\u00a0All other non-drug and non-alcohol causes\u00a0\u00a0",
+false
+],
+[
+"N",
+"+\u00a0Data not shown due to 6 month lag to account for delays in death certificate completion for certain causes of death.\u00a0\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "I_D176.V25",
+"t": "textarea",
+"v": "All Causes of Death\n"
+},
+{
+"n": "finder-action-D176.V25-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V25-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V25-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_mcd",
+"t": "radio",
+"v": "D176.V13",
+"c": true
+},
+{
+"n": "O_mcd",
+"t": "radio",
+"v": "D176.V16",
+"c": false
+},
+{
+"n": "O_mcd",
+"t": "radio",
+"v": "D176.V15",
+"c": false
+},
+{
+"n": "O_mcd",
+"t": "radio",
+"v": "D176.V26",
+"c": false
+},
+{
+"n": "finder-stage-D176.V13",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V13_fmode",
+"t": "hidden",
+"v": "fadv"
+},
+{
+"n": "V_D176.V13",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "V_D176.V13_AND",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V13-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V13-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V13",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(All Causes of Death)",
+true
+],
+[
+"A00-B99",
+"+\u00a0A00-B99\u00a0\u00a0(Certain infectious and parasitic diseases)\u00a0\u00a0",
+false
+],
+[
+"C00-D48",
+"+\u00a0C00-D48\u00a0\u00a0(Neoplasms)\u00a0\u00a0",
+false
+],
+[
+"D50-D89",
+"+\u00a0D50-D89\u00a0\u00a0(Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism)\u00a0\u00a0",
+false
+],
+[
+"E00-E89",
+"+\u00a0E00-E89\u00a0\u00a0(Endocrine, nutritional and metabolic diseases)\u00a0\u00a0",
+false
+],
+[
+"F01-F99",
+"+\u00a0F01-F99\u00a0\u00a0(Mental and behavioural disorders)\u00a0\u00a0",
+false
+],
+[
+"G00-G98",
+"+\u00a0G00-G98\u00a0\u00a0(Diseases of the nervous system)\u00a0\u00a0",
+false
+],
+[
+"H00-H59",
+"+\u00a0H00-H59\u00a0\u00a0(Diseases of the eye and adnexa)\u00a0\u00a0",
+false
+],
+[
+"H60-H95",
+"+\u00a0H60-H95\u00a0\u00a0(Diseases of the ear and mastoid process)\u00a0\u00a0",
+false
+],
+[
+"I00-I99",
+"+\u00a0I00-I99\u00a0\u00a0(Diseases of the circulatory system)\u00a0\u00a0",
+false
+],
+[
+"J00-J98",
+"+\u00a0J00-J98\u00a0\u00a0(Diseases of the respiratory system)\u00a0\u00a0",
+false
+],
+[
+"K00-K92",
+"+\u00a0K00-K92\u00a0\u00a0(Diseases of the digestive system)\u00a0\u00a0",
+false
+],
+[
+"L00-L98",
+"+\u00a0L00-L98\u00a0\u00a0(Diseases of the skin and subcutaneous tissue)\u00a0\u00a0",
+false
+],
+[
+"M00-M99",
+"+\u00a0M00-M99\u00a0\u00a0(Diseases of the musculoskeletal system and connective tissue)\u00a0\u00a0",
+false
+],
+[
+"N00-N99",
+"+\u00a0N00-N99\u00a0\u00a0(Diseases of the genitourinary system)\u00a0\u00a0",
+false
+],
+[
+"O00-O99",
+"+\u00a0O00-O99\u00a0\u00a0(Pregnancy, childbirth and the puerperium)\u00a0\u00a0",
+false
+],
+[
+"P00-P96",
+"+\u00a0P00-P96\u00a0\u00a0(Certain conditions originating in the perinatal period)\u00a0\u00a0",
+false
+],
+[
+"Q00-Q99",
+"+\u00a0Q00-Q99\u00a0\u00a0(Congenital malformations, deformations and chromosomal abnormalities)\u00a0\u00a0",
+false
+],
+[
+"R00-R99",
+"+\u00a0R00-R99\u00a0\u00a0(Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified)\u00a0\u00a0",
+false
+],
+[
+"S00-T98",
+"+\u00a0S00-T98\u00a0\u00a0(Injury, poisoning and certain other consequences of external causes)\u00a0\u00a0",
+false
+],
+[
+"U00-U99",
+"+\u00a0U00-U99\u00a0\u00a0(Codes for special purposes)\u00a0\u00a0",
+false
+],
+[
+"V01-Y89",
+"+\u00a0V01-Y89\u00a0\u00a0(External causes of morbidity and mortality)\u00a0\u00a0",
+false
+],
+[
+"999--999",
+"+\u00a0999--999\u00a0\u00a0(Data not shown due to 6 month lag to account for delays in death certificate completion for certain causes of death.)\u00a0\u00a0",
+false
+]
+],
+"nopts": 23
+},
+{
+"n": "finder-action-D176.V13-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V13-Open Fully",
+"t": "submit",
+"v": "Open Fully"
+},
+{
+"n": "finder-action-D176.V13-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V13-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "finder-stage-D176.V15",
+"t": "hidden",
+"v": ""
+},
+{
+"n": "O_V15_fmode",
+"t": "hidden",
+"v": "fadv"
+},
+{
+"n": "V_D176.V15",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "V_D176.V15_AND",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "L_D176.V15",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"GR113-001",
+"\u00a0Salmonella infections (A01-A02)\u00a0",
+false
+],
+[
+"GR113-002",
+"\u00a0Shigellosis and amebiasis (A03,A06)\u00a0",
+false
+],
+[
+"GR113-003",
+"\u00a0Certain other intestinal infections (A04,A07-A09)\u00a0",
+false
+],
+[
+"GR113-004",
+"\u00a0Tuberculosis (A16-A19)\u00a0",
+false
+],
+[
+"GR113-005",
+"\u00a0\u00a0\u00a0\u00a0Respiratory tuberculosis (A16)\u00a0",
+false
+],
+[
+"GR113-006",
+"\u00a0\u00a0\u00a0\u00a0Other tuberculosis (A17-A19)\u00a0",
+false
+],
+[
+"GR113-007",
+"\u00a0Whooping cough (A37)\u00a0",
+false
+],
+[
+"GR113-008",
+"\u00a0Scarlet fever and erysipelas (A38,A46)\u00a0",
+false
+],
+[
+"GR113-009",
+"\u00a0Meningococcal infection (A39)\u00a0",
+false
+],
+[
+"GR113-010",
+"\u00a0Septicemia (A40-A41)\u00a0",
+false
+],
+[
+"GR113-011",
+"\u00a0Syphilis (A50-A53)\u00a0",
+false
+],
+[
+"GR113-012",
+"\u00a0Acute poliomyelitis (A80)\u00a0",
+false
+],
+[
+"GR113-013",
+"\u00a0Arthropod-borne viral encephalitis (A83-A84,A85.2)\u00a0",
+false
+],
+[
+"GR113-014",
+"\u00a0Measles (B05)\u00a0",
+false
+],
+[
+"GR113-015",
+"\u00a0Viral hepatitis (B15-B19)\u00a0",
+false
+],
+[
+"GR113-016",
+"\u00a0Human immunodeficiency virus (HIV) disease (B20-B24)\u00a0",
+false
+],
+[
+"GR113-017",
+"\u00a0Malaria (B50-B54)\u00a0",
+false
+],
+[
+"GR113-018",
+"\u00a0Other and unspecified infectious and parasitic diseases and their sequelae (A00,A05,A20-A36,A42-A44,A48-A49,A54-A79,A81-A82,A85.0-A85.1,A85.8,A86-B04,B06-B09,B25-B49,B55-B99,U07.1,U09.9)\u00a0",
+false
+],
+[
+"GR113-019",
+"\u00a0Malignant neoplasms (C00-C97)\u00a0",
+false
+],
+[
+"GR113-020",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of lip, oral cavity and pharynx (C00-C14)\u00a0",
+false
+],
+[
+"GR113-021",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of esophagus (C15)\u00a0",
+false
+],
+[
+"GR113-022",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of stomach (C16)\u00a0",
+false
+],
+[
+"GR113-023",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of colon, rectum and anus (C18-C21)\u00a0",
+false
+],
+[
+"GR113-024",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of liver and intrahepatic bile ducts (C22)\u00a0",
+false
+],
+[
+"GR113-025",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of pancreas (C25)\u00a0",
+false
+],
+[
+"GR113-026",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of larynx (C32)\u00a0",
+false
+],
+[
+"GR113-027",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of trachea, bronchus and lung (C33-C34)\u00a0",
+false
+],
+[
+"GR113-028",
+"\u00a0\u00a0\u00a0\u00a0Malignant melanoma of skin (C43)\u00a0",
+false
+],
+[
+"GR113-029",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of breast (C50)\u00a0",
+false
+],
+[
+"GR113-030",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of cervix uteri (C53)\u00a0",
+false
+],
+[
+"GR113-031",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of corpus uteri and uterus, part unspecified (C54-C55)\u00a0",
+false
+],
+[
+"GR113-032",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of ovary (C56)\u00a0",
+false
+],
+[
+"GR113-033",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of prostate (C61)\u00a0",
+false
+],
+[
+"GR113-034",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of kidney and renal pelvis (C64-C65)\u00a0",
+false
+],
+[
+"GR113-035",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasm of bladder (C67)\u00a0",
+false
+],
+[
+"GR113-036",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of meninges, brain and other parts of central nervous system (C70-C72)\u00a0",
+false
+],
+[
+"GR113-037",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)\u00a0",
+false
+],
+[
+"GR113-038",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hodgkin disease (C81)\u00a0",
+false
+],
+[
+"GR113-039",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Non-Hodgkin lymphoma (C82-C85)\u00a0",
+false
+],
+[
+"GR113-040",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Leukemia (C91-C95)\u00a0",
+false
+],
+[
+"GR113-041",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Multiple myeloma and immunoproliferative neoplasms (C88,C90)\u00a0",
+false
+],
+[
+"GR113-042",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified malignant neoplasms of lymphoid, hematopoietic and related tissue (C96)\u00a0",
+false
+],
+[
+"GR113-043",
+"\u00a0\u00a0\u00a0\u00a0All other and unspecified malignant neoplasms (C17,C23-C24,C26-C31,C37-C41,C44-C49,C51-C52,C57-C60,C62-C63,C66,C68-C69,C73-C80,C97)\u00a0",
+false
+],
+[
+"GR113-044",
+"\u00a0In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)\u00a0",
+false
+],
+[
+"GR113-045",
+"\u00a0Anemias (D50-D64)\u00a0",
+false
+],
+[
+"GR113-046",
+"\u00a0Diabetes mellitus (E10-E14)\u00a0",
+false
+],
+[
+"GR113-047",
+"\u00a0Nutritional deficiencies (E40-E64)\u00a0",
+false
+],
+[
+"GR113-048",
+"\u00a0\u00a0\u00a0\u00a0Malnutrition (E40-E46)\u00a0",
+false
+],
+[
+"GR113-049",
+"\u00a0\u00a0\u00a0\u00a0Other nutritional deficiencies (E50-E64)\u00a0",
+false
+],
+[
+"GR113-050",
+"\u00a0Meningitis (G00,G03)\u00a0",
+false
+],
+[
+"GR113-051",
+"\u00a0Parkinson disease (G20-G21)\u00a0",
+false
+],
+[
+"GR113-052",
+"\u00a0Alzheimer disease (G30)\u00a0",
+false
+],
+[
+"GR113-053",
+"\u00a0Major cardiovascular diseases (I00-I78)\u00a0",
+false
+],
+[
+"GR113-054",
+"\u00a0\u00a0\u00a0\u00a0Diseases of heart (I00-I09,I11,I13,I20-I51)\u00a0",
+false
+],
+[
+"GR113-055",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Acute rheumatic fever and chronic rheumatic heart diseases (I00-I09)\u00a0",
+false
+],
+[
+"GR113-056",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hypertensive heart disease (I11)\u00a0",
+false
+],
+[
+"GR113-057",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hypertensive heart and renal disease (I13)\u00a0",
+false
+],
+[
+"GR113-058",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Ischemic heart diseases (I20-I25)\u00a0",
+false
+],
+[
+"GR113-059",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Acute myocardial infarction (I21-I22)\u00a0",
+false
+]
+],
+"nopts": 140
+},
+{
+"n": "finder-stage-D176.V16",
+"t": "hidden",
+"v": ""
+},
+{
+"n": "O_V16_fmode",
+"t": "hidden",
+"v": "fadv"
+},
+{
+"n": "V_D176.V16",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "V_D176.V16_AND",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "L_D176.V16",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0All Causes of Death\u00a0",
+true
+],
+[
+"GR130-001",
+"\u00a0Certain infectious and parasitic diseases (A00-B99,U07.1,U09.9)\u00a0",
+false
+],
+[
+"GR130-002",
+"\u00a0\u00a0\u00a0\u00a0Certain intestinal infectious diseases (A00-A08)\u00a0",
+false
+],
+[
+"GR130-003",
+"\u00a0\u00a0\u00a0\u00a0Diarrhea and gastroenteritis of infectious origin (A09)\u00a0",
+false
+],
+[
+"GR130-004",
+"\u00a0\u00a0\u00a0\u00a0Tuberculosis (A16-A19)\u00a0",
+false
+],
+[
+"GR130-005",
+"\u00a0\u00a0\u00a0\u00a0Tetanus (A33,A35)\u00a0",
+false
+],
+[
+"GR130-006",
+"\u00a0\u00a0\u00a0\u00a0Diphtheria (A36)\u00a0",
+false
+],
+[
+"GR130-007",
+"\u00a0\u00a0\u00a0\u00a0Whooping cough (A37)\u00a0",
+false
+],
+[
+"GR130-008",
+"\u00a0\u00a0\u00a0\u00a0Meningococcal infection (A39)\u00a0",
+false
+],
+[
+"GR130-009",
+"\u00a0\u00a0\u00a0\u00a0Septicemia (A40-A41)\u00a0",
+false
+],
+[
+"GR130-010",
+"\u00a0\u00a0\u00a0\u00a0Congenital syphilis (A50)\u00a0",
+false
+],
+[
+"GR130-011",
+"\u00a0\u00a0\u00a0\u00a0Gonococcal infection (A54)\u00a0",
+false
+],
+[
+"GR130-012",
+"\u00a0\u00a0\u00a0\u00a0Viral diseases (A80-B34)\u00a0",
+false
+],
+[
+"GR130-013",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Acute poliomyelitis (A80)\u00a0",
+false
+],
+[
+"GR130-014",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Varicella (chickenpox) (B01)\u00a0",
+false
+],
+[
+"GR130-015",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Measles (B05)\u00a0",
+false
+],
+[
+"GR130-016",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Human immunodeficiency virus (HIV) disease (B20-B24)\u00a0",
+false
+],
+[
+"GR130-017",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Mumps (B26)\u00a0",
+false
+],
+[
+"GR130-018",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified viral diseases (A81-B00,B02-B04,B06-B19,B25,B27-B34)\u00a0",
+false
+],
+[
+"GR130-019",
+"\u00a0\u00a0\u00a0\u00a0Candidiasis (B37)\u00a0",
+false
+],
+[
+"GR130-020",
+"\u00a0\u00a0\u00a0\u00a0Malaria (B50-B54)\u00a0",
+false
+],
+[
+"GR130-021",
+"\u00a0\u00a0\u00a0\u00a0Pneumocystosis (B59)\u00a0",
+false
+],
+[
+"GR130-022",
+"\u00a0\u00a0\u00a0\u00a0All other and unspecified infectious and parasitic diseases (A20-A32,A38,A42-A49,A51-A53,A55-A79,B35-B36,B38-B49,B55-B58,B60-B99)\u00a0",
+false
+],
+[
+"GR130-023",
+"\u00a0Neoplasms (C00-D48)\u00a0",
+false
+],
+[
+"GR130-024",
+"\u00a0\u00a0\u00a0\u00a0Malignant neoplasms (C00-C97)\u00a0",
+false
+],
+[
+"GR130-025",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Hodgkin disease and non-Hodgkin lymphomas (C81-C85)\u00a0",
+false
+],
+[
+"GR130-026",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Leukemia (C91-C95)\u00a0",
+false
+],
+[
+"GR130-027",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Other and unspecified malignant neoplasms (C00-C80,C88,C90,C96-C97)\u00a0",
+false
+],
+[
+"GR130-028",
+"\u00a0\u00a0\u00a0\u00a0In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behavior (D00-D48)\u00a0",
+false
+],
+[
+"GR130-029",
+"\u00a0Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)\u00a0",
+false
+],
+[
+"GR130-030",
+"\u00a0\u00a0\u00a0\u00a0Anemias (D50-D64)\u00a0",
+false
+],
+[
+"GR130-031",
+"\u00a0\u00a0\u00a0\u00a0Hemorrhagic conditions and other diseases of blood and blood-forming organs (D65-D76)\u00a0",
+false
+],
+[
+"GR130-032",
+"\u00a0\u00a0\u00a0\u00a0Certain disorders involving the immune mechanism (D80-D89)\u00a0",
+false
+],
+[
+"GR130-033",
+"\u00a0Endocrine, nutritional and metabolic diseases (E00-E88)\u00a0",
+false
+],
+[
+"GR130-034",
+"\u00a0\u00a0\u00a0\u00a0Short stature, not elsewhere classified (E34.3)\u00a0",
+false
+],
+[
+"GR130-035",
+"\u00a0\u00a0\u00a0\u00a0Nutritional deficiencies (E40-E64)\u00a0",
+false
+],
+[
+"GR130-036",
+"\u00a0\u00a0\u00a0\u00a0Cystic fibrosis (E84)\u00a0",
+false
+],
+[
+"GR130-037",
+"\u00a0\u00a0\u00a0\u00a0Volume depletion, disorders of fluid, electrolyte and acid-base balance (E86-E87)\u00a0",
+false
+],
+[
+"GR130-038",
+"\u00a0\u00a0\u00a0\u00a0All other endocrine, nutritional and metabolic diseases (E00-E32,E34.0-E34.2,E34.4-E34.9,E65-E83,E85,E88)\u00a0",
+false
+],
+[
+"GR130-039",
+"\u00a0Diseases of the nervous system (G00-G98)\u00a0",
+false
+],
+[
+"GR130-040",
+"\u00a0\u00a0\u00a0\u00a0Meningitis (G00,G03)\u00a0",
+false
+],
+[
+"GR130-041",
+"\u00a0\u00a0\u00a0\u00a0Infantile spinal muscular atrophy, type I (Werdnig-Hoffman) (G12.0)\u00a0",
+false
+],
+[
+"GR130-042",
+"\u00a0\u00a0\u00a0\u00a0Infantile cerebral palsy (G80)\u00a0",
+false
+],
+[
+"GR130-043",
+"\u00a0\u00a0\u00a0\u00a0Anoxic brain damage, not elsewhere classified (G93.1)\u00a0",
+false
+],
+[
+"GR130-044",
+"\u00a0\u00a0\u00a0\u00a0Other diseases of nervous system (G04,G06-G11,G12.1-G12.9,G20-G72,G81-G92,G93.0,G93.2-G93.9,G95-G98)\u00a0",
+false
+],
+[
+"GR130-045",
+"\u00a0Diseases of the ear and mastoid process (H60-H93)\u00a0",
+false
+],
+[
+"GR130-046",
+"\u00a0Diseases of the circulatory system (I00-I99)\u00a0",
+false
+],
+[
+"GR130-047",
+"\u00a0\u00a0\u00a0\u00a0Pulmonary heart disease and diseases of pulmonary circulation (I26-I28)\u00a0",
+false
+],
+[
+"GR130-048",
+"\u00a0\u00a0\u00a0\u00a0Pericarditis, endocarditis and myocarditis (I30,I33,I40)\u00a0",
+false
+],
+[
+"GR130-049",
+"\u00a0\u00a0\u00a0\u00a0Cardiomyopathy (I42)\u00a0",
+false
+],
+[
+"GR130-050",
+"\u00a0\u00a0\u00a0\u00a0Cardiac arrest (I46)\u00a0",
+false
+],
+[
+"GR130-051",
+"\u00a0\u00a0\u00a0\u00a0Cerebrovascular diseases (I60-I69)\u00a0",
+false
+],
+[
+"GR130-052",
+"\u00a0\u00a0\u00a0\u00a0All other diseases of circulatory system (I00-I25,I31,I34-I38,I44-I45,I47-I51,I70-I99)\u00a0",
+false
+],
+[
+"GR130-053",
+"\u00a0Diseases of the respiratory system (J00-J98,U04)\u00a0",
+false
+],
+[
+"GR130-054",
+"\u00a0\u00a0\u00a0\u00a0Acute upper respiratory infections (J00-J06)\u00a0",
+false
+],
+[
+"GR130-055",
+"\u00a0\u00a0\u00a0\u00a0Influenza and pneumonia (J09-J18)\u00a0",
+false
+],
+[
+"GR130-056",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Influenza (J09-J11)\u00a0",
+false
+],
+[
+"GR130-057",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Pneumonia (J12-J18)\u00a0",
+false
+],
+[
+"GR130-058",
+"\u00a0\u00a0\u00a0\u00a0Acute bronchitis and acute bronchiolitis (J20-J21)\u00a0",
+false
+],
+[
+"GR130-059",
+"\u00a0\u00a0\u00a0\u00a0Bronchitis, chronic and unspecified (J40-J42)\u00a0",
+false
+]
+],
+"nopts": 161
+},
+{
+"n": "finder-stage-D176.V26",
+"t": "hidden",
+"v": "codeset"
+},
+{
+"n": "O_V26_fmode",
+"t": "hidden",
+"v": "fadv"
+},
+{
+"n": "V_D176.V26",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "V_D176.V26_AND",
+"t": "textarea",
+"v": ""
+},
+{
+"n": "finder-action-D176.V26-Search",
+"t": "submit",
+"v": "Search"
+},
+{
+"n": "finder-action-D176.V26-Details",
+"t": "submit",
+"v": "Details"
+},
+{
+"n": "F_D176.V26",
+"t": "select-multiple",
+"opts": [
+[
+"*All*",
+"\u00a0\u00a0\u00a0*All*\u00a0\u00a0(All Causes of Death)",
+true
+],
+[
+"D",
+"-\u00a0\u00a0D\u00a0\u00a0(Drug-induced causes)\u00a0\u00a0",
+false
+],
+[
+"D1",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0D1\u00a0\u00a0(Drug poisonings (overdose) Unintentional (X40-X44))\u00a0\u00a0",
+false
+],
+[
+"D2",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0D2\u00a0\u00a0(Drug poisonings (overdose) Suicide (X60-X64))\u00a0\u00a0",
+false
+],
+[
+"D3",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0D3\u00a0\u00a0(Drug poisonings (overdose) Homicide (X85))\u00a0\u00a0",
+false
+],
+[
+"D4",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0D4\u00a0\u00a0(Drug poisonings (overdose) Undetermined (Y10-Y14))\u00a0\u00a0",
+false
+],
+[
+"D9",
+"\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0D9\u00a0\u00a0(All other drug-induced causes)\u00a0\u00a0",
+false
+],
+[
+"A",
+"+\u00a0A\u00a0\u00a0(Alcohol-induced causes)\u00a0\u00a0",
+false
+],
+[
+"O",
+"+\u00a0O\u00a0\u00a0(All other non-drug and non-alcohol causes)\u00a0\u00a0",
+false
+],
+[
+"N",
+"+\u00a0N\u00a0\u00a0(Data not shown due to 6 month lag to account for delays in death certificate completion for certain causes of death.)\u00a0\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "finder-action-D176.V26-Open",
+"t": "submit",
+"v": "Open"
+},
+{
+"n": "finder-action-D176.V26-Close",
+"t": "submit",
+"v": "Close"
+},
+{
+"n": "finder-action-D176.V26-Close All",
+"t": "submit",
+"v": "Close All"
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "O_change_action-Send-Export Results",
+"t": "checkbox",
+"v": "Export Results",
+"c": false
+},
+{
+"n": "O_export-format",
+"t": "select-one",
+"opts": [
+[
+"xls",
+"XLS (Export as Excel compatible)",
+true
+],
+[
+"tsv",
+"TSV (Export as Tab Separated Values)",
+false
+],
+[
+"csv",
+"CSV (Export as Comma Separated Values)",
+false
+]
+],
+"nopts": 3
+},
+{
+"n": "O_show_totals",
+"t": "checkbox",
+"v": "true",
+"c": true
+},
+{
+"n": "O_show_zeros",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_show_suppressed",
+"t": "checkbox",
+"v": "true",
+"c": false
+},
+{
+"n": "O_precision",
+"t": "select-one",
+"opts": [
+[
+"0",
+"\u00a00\u00a0",
+false
+],
+[
+"1",
+"\u00a01\u00a0",
+true
+],
+[
+"2",
+"\u00a02\u00a0",
+false
+],
+[
+"3",
+"\u00a03\u00a0",
+false
+],
+[
+"4",
+"\u00a04\u00a0",
+false
+],
+[
+"5",
+"\u00a05\u00a0",
+false
+],
+[
+"6",
+"\u00a06\u00a0",
+false
+],
+[
+"7",
+"\u00a07\u00a0",
+false
+],
+[
+"8",
+"\u00a08\u00a0",
+false
+],
+[
+"9",
+"\u00a09\u00a0",
+false
+]
+],
+"nopts": 10
+},
+{
+"n": "O_timeout",
+"t": "select-one",
+"opts": [
+[
+"60",
+"\u00a01\u00a0",
+false
+],
+[
+"120",
+"\u00a02\u00a0",
+false
+],
+[
+"180",
+"\u00a03\u00a0",
+false
+],
+[
+"240",
+"\u00a04\u00a0",
+false
+],
+[
+"300",
+"\u00a05\u00a0",
+false
+],
+[
+"360",
+"\u00a06\u00a0",
+false
+],
+[
+"420",
+"\u00a07\u00a0",
+false
+],
+[
+"480",
+"\u00a08\u00a0",
+false
+],
+[
+"540",
+"\u00a09\u00a0",
+false
+],
+[
+"600",
+"\u00a010\u00a0",
+true
+],
+[
+"660",
+"\u00a011\u00a0",
+false
+],
+[
+"720",
+"\u00a012\u00a0",
+false
+],
+[
+"780",
+"\u00a013\u00a0",
+false
+],
+[
+"840",
+"\u00a014\u00a0",
+false
+],
+[
+"900",
+"\u00a015\u00a0",
+false
+]
+],
+"nopts": 15
+},
+{
+"n": "action-Send",
+"t": "submit",
+"v": "Send"
+},
+{
+"n": "action-Reset",
+"t": "submit",
+"v": "Reset"
+}
+]
+}

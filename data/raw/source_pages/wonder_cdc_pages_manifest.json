@@ -1,0 +1,82 @@
+[
+ {
+  "url": "https://wonder.cdc.gov/mcd.html",
+  "status": 200,
+  "file": "wonder_cdc_gov_mcd_html.html",
+  "bytes": 177329,
+  "sha256": "066cc79310c5fe96f57b8f392a8717d13f866757e6c96a1e3103453044017a98",
+  "retrieved_utc": "2026-12-06T11:25:16+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/ucd.html",
+  "status": 404,
+  "file": "wonder_cdc_gov_ucd_html.html",
+  "bytes": 1687,
+  "sha256": "0fcf551a4e042b5626dfafeb281d50ab321dea04f065c0057d831db60f6b2c9e",
+  "retrieved_utc": "2026-12-06T11:25:19+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/wonder/help/wonder-api.html",
+  "status": 200,
+  "file": "wonder_cdc_gov_wonder_help_wonder_api_html.html",
+  "bytes": 195277,
+  "sha256": "c2277dcb8f1bc11208ff5d4f3e2fb9b0725d93ad53b65237cc831a4008514ca4",
+  "retrieved_utc": "2026-12-06T11:25:23+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/wonder/help/mcd-provisional.html",
+  "status": 200,
+  "file": "wonder_cdc_gov_wonder_help_mcd_provisional_html.html",
+  "bytes": 436237,
+  "sha256": "78687c09802cbfad530335f57b120cd729660b6689a810225eb24aea3ee07e36",
+  "retrieved_utc": "2026-12-06T11:25:28+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/wonder/help/mcd.html",
+  "status": 200,
+  "file": "wonder_cdc_gov_wonder_help_mcd_html.html",
+  "bytes": 400955,
+  "sha256": "50a29d2c5e03a07fab908e70c9d7b2eaf2fe1cd32b848835f4dcd95ee7ca07a8",
+  "retrieved_utc": "2026-12-06T11:25:31+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/wonder/help/mcd-expanded.html",
+  "status": 200,
+  "file": "wonder_cdc_gov_wonder_help_mcd_expanded_html.html",
+  "bytes": 391856,
+  "sha256": "63ba76de1d5b90f4c0bdcae4e79baa68c45f5b0f529b165756a356a08cd46d9f",
+  "retrieved_utc": "2026-12-06T11:25:35+00:00"
+ },
+ {
+  "url": "https://wonder.cdc.gov/DataUse.html",
+  "status": 404,
+  "file": "wonder_cdc_gov_DataUse_html.html",
+  "bytes": 1687,
+  "sha256": "0fcf551a4e042b5626dfafeb281d50ab321dea04f065c0057d831db60f6b2c9e",
+  "retrieved_utc": "2026-12-06T11:25:38+00:00"
+ },
+ {
+  "url": "https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm",
+  "status": 200,
+  "file": "www_cdc_gov_nchs_data_access_vitalstatsonline_htm.html",
+  "bytes": 296238,
+  "sha256": "db1e3a4a2d7d4286b05d4e4bcc543be991efd12ebfca80c13ce0d48cdfaff9e7",
+  "retrieved_utc": "2026-12-06T11:25:42+00:00"
+ },
+ {
+  "url": "https://www.cdc.gov/nchs/nvss/mortality_public_use_data.htm",
+  "status": 200,
+  "file": "www_cdc_gov_nchs_nvss_mortality_public_use_data_htm.html",
+  "bytes": 146233,
+  "sha256": "5eac6671f9166cde6f60149e99f09898f06e7a074c1166d21f536179890818a1",
+  "retrieved_utc": "2026-12-06T11:25:45+00:00"
+ },
+ {
+  "url": "https://www.cdc.gov/nchs/nvss/vsrr/mortality.htm",
+  "status": 200,
+  "file": "www_cdc_gov_nchs_nvss_vsrr_mortality_htm.html",
+  "bytes": 129461,
+  "sha256": "58ac23b3d45cb8b1eaac048862f8b8918ca964825e152edc101d214510df5487",
+  "retrieved_utc": "2026-12-06T11:25:49+00:00"
+ }
+]

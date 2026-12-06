@@ -1,0 +1,22 @@
+ucd_chapter,known,supp
+V01-Y89 (External causes of morbidity and mortality),8710.0,0
+I00-I99 (Diseases of the circulatory system),1829.0,0
+F01-F99 (Mental and behavioural disorders),186.0,0
+"E00-E88 (Endocrine, nutritional and metabolic diseases)",177.0,0
+J00-J98 (Diseases of the respiratory system),89.0,2
+A00-B99 (Certain infectious and parasitic diseases),11.0,6
+D50-D89 (Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism),0.0,5
+999--999 (Data not shown due to 6 month lag to account for delays in death certificate completion for certain causes of death.),0.0,0
+C00-D48 (Neoplasms),0.0,7
+H60-H93 (Diseases of the ear and mastoid process),0.0,0
+H00-H57 (Diseases of the eye and adnexa),0.0,0
+K00-K92 (Diseases of the digestive system),0.0,7
+G00-G98 (Diseases of the nervous system),0.0,7
+L00-L98 (Diseases of the skin and subcutaneous tissue),0.0,3
+M00-M99 (Diseases of the musculoskeletal system and connective tissue),0.0,5
+"O00-O99 (Pregnancy, childbirth and the puerperium)",0.0,0
+N00-N98 (Diseases of the genitourinary system),0.0,6
+P00-P96 (Certain conditions originating in the perinatal period),0.0,2
+"Q00-Q99 (Congenital malformations, deformations and chromosomal abnormalities)",0.0,3
+"R00-R99 (Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified)",0.0,2
+U00-U99 (Codes for special purposes),0.0,5

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Heat mortality surveillance capture: feasibility and comparability assessment of heat-coded versus model-based hot-weather mortality in U.S. death-certificate data"
+type: software
+authors:
+  - family-names: Onishi
+    given-names: Tatsuki
+repository-code: "https://github.com/bougtoir/heat-mortality-surveillance-capture"
+keywords: [heat, mortality, surveillance, death certificates, ICD-10, CDC WONDER, gridMET]

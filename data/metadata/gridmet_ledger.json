@@ -1,0 +1,164 @@
+{
+ "files": [
+  {
+   "name": "tmmx_2017.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2017.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2017.nc",
+   "bytes": 147777936,
+   "sha256": "ce02b9b85c530a170c28cdcd7de8c486b4c55922496d6847665282feafc5cffb",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:26Z"
+  },
+  {
+   "name": "tmmn_2017.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2017.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2017.nc",
+   "bytes": 148612196,
+   "sha256": "ca68740579c0ec36e6117ca2cdac427545b4177df352dbcb7344b8909d1f6ddb",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:26Z"
+  },
+  {
+   "name": "tmmx_2018.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2018.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2018.nc",
+   "bytes": 147414908,
+   "sha256": "ca7ecd45d5bb9caff9fba856fd027de701d5ad8f7fa644efc46a51b7c3d59956",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:27Z"
+  },
+  {
+   "name": "tmmn_2018.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2018.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2018.nc",
+   "bytes": 147893046,
+   "sha256": "2c4ea13b8694efb3891fba8c44f548add0391650df7a134e5851bcda8fb797ee",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:27Z"
+  },
+  {
+   "name": "tmmx_2019.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2019.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2019.nc",
+   "bytes": 146210646,
+   "sha256": "ed09a5599b09ec774e2e71f0c64f5680ec86a26f637a3c7a155f0f874f7428f8",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:27Z"
+  },
+  {
+   "name": "tmmn_2019.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2019.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2019.nc",
+   "bytes": 147272996,
+   "sha256": "7495ab02046ad29a81244b5538759dbc985d37fb74e6d28acc851b304938e9e1",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:28Z"
+  },
+  {
+   "name": "tmmx_2020.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2020.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2020.nc",
+   "bytes": 146666936,
+   "sha256": "20eaefa2944e0e49aa4d9f6cb09b665b681185cc13e01bff8e39f1334e91ef10",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:28Z"
+  },
+  {
+   "name": "tmmn_2020.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2020.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2020.nc",
+   "bytes": 148384629,
+   "sha256": "b1c03b90598e7736f3ff4c9bfde8df2ed72e6d2f4cf81984415491a7fcb1d151",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:29Z"
+  },
+  {
+   "name": "tmmx_2021.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2021.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2021.nc",
+   "bytes": 148650225,
+   "sha256": "14d0665c9474847a1b30376050ac774b977956dc2df100ffd5b0bd70e325f433",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:29Z"
+  },
+  {
+   "name": "tmmn_2021.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2021.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2021.nc",
+   "bytes": 151149798,
+   "sha256": "8e27133c9473ca385a1e49556dafbf247ba0e5b287da4bc478ad8472d671b96b",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:30Z"
+  },
+  {
+   "name": "tmmx_2022.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmx_2022.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2022.nc",
+   "bytes": 149787367,
+   "sha256": "39a8701af57cf1d24ba85509e4d1f5a7944a29b6c9cac95f584e27af5a0f6201",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:30Z"
+  },
+  {
+   "name": "tmmn_2022.nc",
+   "path": "/home/ubuntu/repos/wip/heat_accidents_mortality/data/raw/gridmet/tmmn_2022.nc",
+   "origin": "heat_accidents_mortality (read-only reference)",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2022.nc",
+   "bytes": 152472547,
+   "sha256": "d1c6b1ad0cb20ba6165467cbb28f7b523c87ced3855c38d2fa22d09f495392cb",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:31Z"
+  },
+  {
+   "name": "tmmx_2023.nc",
+   "path": "data/raw/gridmet/tmmx_2023.nc",
+   "origin": "downloaded by this project",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2023.nc",
+   "bytes": 150069607,
+   "sha256": "4089927898fdb8f802b31ee803d8ffbae0d7b2d9f13fc7eb8f303ce21e87971a",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:34Z"
+  },
+  {
+   "name": "tmmn_2023.nc",
+   "path": "data/raw/gridmet/tmmn_2023.nc",
+   "origin": "downloaded by this project",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2023.nc",
+   "bytes": 152542753,
+   "sha256": "71715709b7abf9d4db8ea917e410b4b5aba2dc2cacf49dd0e7618a9b97cd4ae8",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:37Z"
+  },
+  {
+   "name": "tmmx_2024.nc",
+   "path": "data/raw/gridmet/tmmx_2024.nc",
+   "origin": "downloaded by this project",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmx_2024.nc",
+   "bytes": 151343309,
+   "sha256": "a6fc9d8bf0e6662133968d5af8cd45c2040d18aae361503ea97579a968bf0987",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:40Z"
+  },
+  {
+   "name": "tmmn_2024.nc",
+   "path": "data/raw/gridmet/tmmn_2024.nc",
+   "origin": "downloaded by this project",
+   "url": "https://www.northwestknowledge.net/metdata/data/tmmn_2024.nc",
+   "bytes": 153583805,
+   "sha256": "7f421a313afa0b9b065bc807f6a695fb9c6648c130b6dd8bb2baa6e37da07509",
+   "use_conditions": "gridMET (Abatzoglou 2013), University of Idaho; public, CC0/attribution requested",
+   "registered_utc": "2026-12-06T11:31:43Z"
+  }
+ ]
+}

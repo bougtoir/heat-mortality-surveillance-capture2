@@ -1,0 +1,10 @@
+{
+ "F8_regions_with_C3_lo_gt_0": 4,
+ "F8": true,
+ "stratum_allcause_suppressed_frac": {
+  "agelt65": 0.0,
+  "agege65": 0.0,
+  "metro": 0.0,
+  "nonmetro": 0.0002564102564102564
+ }
+}

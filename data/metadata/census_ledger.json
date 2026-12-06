@@ -1,0 +1,8 @@
+{
+ "url": "https://api.census.gov/data/2020/dec/pl?get=P1_001N&for=county:*&key=<CENSUS_API_KEY>",
+ "path": "data/raw/census/dec2020_pl_P1_001N_county.json",
+ "bytes": 70775,
+ "sha256": "fbcad4a6862693c1fcce8220128f91f71c83c4c35d285204220af4bb4981849a",
+ "retrieved_utc": "2026-12-06T11:36:06Z",
+ "use_conditions": "U.S. Census Bureau public data"
+}

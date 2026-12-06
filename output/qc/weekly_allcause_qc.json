@@ -1,0 +1,2084 @@
+{
+ "state_weeks": 17885,
+ "states": 49,
+ "weeks_per_year": {
+  "2018": 52,
+  "2019": 52,
+  "2020": 53,
+  "2021": 52,
+  "2022": 52,
+  "2023": 52,
+  "2024": 52
+ },
+ "allcause_suppressed": 0,
+ "allcause_suppressed_frac": 0.0,
+ "allcause_zero": 0,
+ "week_not_available_rows": [
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "01",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "04",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "05",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "06",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "08",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "09",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "10",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "11",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "12",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "13",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "16",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "17",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "18",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "19",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "20",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "21",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "22",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "23",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "24",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "25",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "26",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "27",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "28",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "29",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "30",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "31",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "32",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "33",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "34",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "35",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "36",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "37",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "38",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "39",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "40",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "41",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "42",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "44",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "45",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "46",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "47",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "48",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "49",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "50",
+   "label": "2018 Week Not Available",
+   "deaths": "10+"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "51",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "53",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "54",
+   "label": "2018 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "55",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2018.html",
+   "state_fips": "56",
+   "label": "2018 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "01",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "04",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "05",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "06",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "08",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "09",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "10",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "11",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "12",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "13",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "16",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "17",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "18",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "19",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "20",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "21",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "22",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "23",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "24",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "25",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "26",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "27",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "28",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "29",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "30",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "31",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "32",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "33",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "34",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "35",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "36",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "37",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "38",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "39",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "40",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "41",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "42",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "44",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "45",
+   "label": "2019 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "46",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "47",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "48",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "49",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "50",
+   "label": "2019 Week Not Available",
+   "deaths": "10+"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "51",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "53",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "54",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "55",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2019.html",
+   "state_fips": "56",
+   "label": "2019 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "01",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "04",
+   "label": "2020 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "05",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "06",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "08",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "09",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "10",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "11",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "12",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "13",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "16",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "17",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "18",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "19",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "20",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "21",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "22",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "23",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "24",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "25",
+   "label": "2020 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "26",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "27",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "28",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "29",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "30",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "31",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "32",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "33",
+   "label": "2020 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "34",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "35",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "36",
+   "label": "2020 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "37",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "38",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "39",
+   "label": "2020 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "40",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "41",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "42",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "44",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "45",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "46",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "47",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "48",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "49",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "50",
+   "label": "2020 Week Not Available",
+   "deaths": "10+"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "51",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "53",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "54",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "55",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2020.html",
+   "state_fips": "56",
+   "label": "2020 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "01",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "04",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "05",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "06",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "08",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "09",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "10",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "11",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "12",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "13",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "16",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "17",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "18",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "19",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "20",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "21",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "22",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "23",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "24",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "25",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "26",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "27",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "28",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "29",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "30",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "31",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "32",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "33",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "34",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "35",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "36",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "37",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "38",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "39",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "40",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "41",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "42",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "44",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "45",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "46",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "47",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "48",
+   "label": "2021 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "49",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "50",
+   "label": "2021 Week Not Available",
+   "deaths": "10+"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "51",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "53",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "54",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "55",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2021.html",
+   "state_fips": "56",
+   "label": "2021 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "01",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "04",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "05",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "06",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "08",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "09",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "10",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "11",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "12",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "13",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "16",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "17",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "18",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "19",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "20",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "21",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "22",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "23",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "24",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "25",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "26",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "27",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "28",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "29",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "30",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "31",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "32",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "33",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "34",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "35",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "36",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "37",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "38",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "39",
+   "label": "2022 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "40",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "41",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "42",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "44",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "45",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "46",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "47",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "48",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "49",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "50",
+   "label": "2022 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "51",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "53",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "54",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "55",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2022.html",
+   "state_fips": "56",
+   "label": "2022 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "01",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "04",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "05",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "06",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "08",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "09",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "10",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "11",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "12",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "13",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "16",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "17",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "18",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "19",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "20",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "21",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "22",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "23",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "24",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "25",
+   "label": "2023 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "26",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "27",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "28",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "29",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "30",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "31",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "32",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "33",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "34",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "35",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "36",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "37",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "38",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "39",
+   "label": "2023 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "40",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "41",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "42",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "44",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "45",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "46",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "47",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "48",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "49",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "50",
+   "label": "2023 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "51",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "53",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "54",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "55",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2023.html",
+   "state_fips": "56",
+   "label": "2023 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "01",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "04",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "05",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "06",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "08",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "09",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "10",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "11",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "12",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "13",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "16",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "17",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "18",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "19",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "20",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "21",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "22",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "23",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "24",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "25",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "26",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "27",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "28",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "29",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "30",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "31",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "32",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "33",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "34",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "35",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "36",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "37",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "38",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "39",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "40",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "41",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "42",
+   "label": "2024 Week Not Available",
+   "deaths": "suppressed"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "44",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "45",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "46",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "47",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "48",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "49",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "50",
+   "label": "2024 Week Not Available",
+   "deaths": "10+"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "51",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "53",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "54",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "55",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  },
+  {
+   "file": "allcause_conus_state_mmwrweek_2024.html",
+   "state_fips": "56",
+   "label": "2024 Week Not Available",
+   "deaths": "0"
+  }
+ ],
+ "u071_suppressed_by_year": {
+  "2020": 295,
+  "2021": 287,
+  "2022": 572,
+  "2023": 1083,
+  "2024": 1409
+ },
+ "min_weekly_deaths": 69
+}

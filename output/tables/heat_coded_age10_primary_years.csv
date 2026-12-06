@@ -1,0 +1,15 @@
+,known,known,supp,supp
+construct,C1_underlying,C2_any_mention,C1_underlying,C2_any_mention
+age10,,,,
+1-4 years,141.0,171.0,0,0
+15-24 years,117.0,196.0,0,0
+25-34 years,279.0,647.0,0,0
+35-44 years,412.0,986.0,0,0
+45-54 years,585.0,1221.0,0,0
+5-14 years,0.0,0.0,5,5
+55-64 years,822.0,1649.0,0,0
+65-74 years,917.0,1673.0,0,0
+75-84 years,716.0,1210.0,0,0
+85+ years,314.0,551.0,0,0
+< 1 year,47.0,86.0,1,0
+Not Stated,0.0,0.0,3,3

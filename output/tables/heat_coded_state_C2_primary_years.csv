@@ -1,0 +1,50 @@
+state,known,supp
+Arizona (04),2575.0,0
+Texas (48),1070.0,0
+Nevada (32),977.0,0
+California (06),675.0,0
+Florida (12),255.0,0
+Louisiana (22),210.0,0
+Missouri (29),139.0,0
+Arkansas (05),130.0,0
+Oklahoma (40),128.0,1
+Illinois (17),126.0,0
+Pennsylvania (42),126.0,0
+Maryland (24),122.0,0
+Tennessee (47),120.0,0
+Mississippi (28),119.0,0
+Georgia (13),107.0,1
+New York (36),107.0,0
+South Carolina (45),105.0,0
+Alabama (01),102.0,0
+Ohio (39),92.0,0
+Indiana (18),86.0,0
+North Carolina (37),84.0,0
+Washington (53),81.0,2
+New Mexico (35),66.0,1
+Oregon (41),63.0,2
+Colorado (08),63.0,1
+Kentucky (21),58.0,1
+Kansas (20),52.0,2
+Michigan (26),45.0,2
+Virginia (51),34.0,3
+Wisconsin (55),33.0,3
+Iowa (19),22.0,3
+Utah (49),14.0,4
+Idaho (16),10.0,4
+Delaware (10),0.0,5
+Connecticut (09),0.0,4
+District of Columbia (11),0.0,2
+New Jersey (34),0.0,5
+Massachusetts (25),0.0,5
+Maine (23),0.0,4
+Minnesota (27),0.0,5
+Montana (30),0.0,5
+North Dakota (38),0.0,5
+Nebraska (31),0.0,5
+New Hampshire (33),0.0,3
+Rhode Island (44),0.0,4
+South Dakota (46),0.0,5
+Vermont (50),0.0,4
+West Virginia (54),0.0,5
+Wyoming (56),0.0,4

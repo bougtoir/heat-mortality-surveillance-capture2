@@ -1,0 +1,38 @@
+{
+ "rule": "drop group if k==1, or total == shown sum, or total == shown sum + 9k (k suppressed cells)",
+ "groups_checked": 63,
+ "groups_with_suppression": 49,
+ "disclosive_groups_dropped": [
+  {
+   "source_file": "c1_ucd_heat_conus_year_age10.html",
+   "construct": "C1_underlying",
+   "mmwr_year": "2018"
+  },
+  {
+   "source_file": "c1_ucd_heat_conus_year_age10.html",
+   "construct": "C1_underlying",
+   "mmwr_year": "2024"
+  },
+  {
+   "source_file": "c2_mcd_heat_conus_year_age10.html",
+   "construct": "C2_any_mention",
+   "mmwr_year": "2018"
+  },
+  {
+   "source_file": "c2_mcd_heat_conus_year_age10.html",
+   "construct": "C2_any_mention",
+   "mmwr_year": "2024"
+  }
+ ],
+ "rows_private": 1871,
+ "rows_public": 1823,
+ "public_file_disclosive_groups": 0,
+ "weekly_allcause_public": {
+  "rows": 17885,
+  "suppressed_cells": 0,
+  "dropped_columns": [
+   "u071_deaths",
+   "u071_deaths_suppressed"
+  ]
+ }
+}

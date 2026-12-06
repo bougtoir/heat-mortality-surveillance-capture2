@@ -1,0 +1,83 @@
+{
+ "F1": true,
+ "F2": true,
+ "F3": true,
+ "F4": true,
+ "F5": true,
+ "F6": true,
+ "F7": false,
+ "F7_detail": [
+  {
+   "spec": "primary",
+   "C3_model_based_attributable": 30721.35725927353,
+   "C3_lo": 23164.48519913793,
+   "C3_hi": 38687.997687081785,
+   "surveillance_capture_fraction": 0.27427173639786157,
+   "scf_lo": 0.21779364538599727,
+   "scf_hi": 0.3637468472190892
+  },
+  {
+   "spec": "S1_lag0",
+   "C3_model_based_attributable": 30748.411950236798,
+   "C3_lo": 22951.40981369817,
+   "C3_hi": 38595.24256313757,
+   "surveillance_capture_fraction": 0.27403041216036234,
+   "scf_lo": 0.2183170630197206,
+   "scf_hi": 0.3671234345143373
+  },
+  {
+   "spec": "S2_lag0_2",
+   "C3_model_based_attributable": 31692.300826614002,
+   "C3_lo": 23238.911221385253,
+   "C3_hi": 40071.87563279862,
+   "surveillance_capture_fraction": 0.26586898963562033,
+   "scf_lo": 0.21027216389500136,
+   "scf_hi": 0.36258260475160053
+  },
+  {
+   "spec": "S3_knots_25_50_75",
+   "C3_model_based_attributable": 34219.62010261127,
+   "C3_lo": 24694.820092185484,
+   "C3_hi": 44539.55647436065,
+   "surveillance_capture_fraction": 0.24623300827810826,
+   "scf_lo": 0.18918015390109016,
+   "scf_hi": 0.3412051595882845
+  },
+  {
+   "spec": "S4_harm2",
+   "C3_model_based_attributable": 6576.128937531838,
+   "C3_lo": 2628.24978433866,
+   "C3_hi": 10882.589923936235,
+   "surveillance_capture_fraction": 1.2813009112261198,
+   "scf_lo": 0.7742647998104247,
+   "scf_hi": 3.2059361586583583
+  },
+  {
+   "spec": "S4_harm4",
+   "C3_model_based_attributable": 16201.25297190022,
+   "C3_lo": 7825.44269854535,
+   "C3_hi": 25067.44065044881,
+   "surveillance_capture_fraction": 0.5200832315015527,
+   "scf_lo": 0.33613333395628453,
+   "scf_hi": 1.076749479435113
+  },
+  {
+   "spec": "S8_2018_2019",
+   "C3_model_based_attributable": 5357.138953975647,
+   "C3_lo": 2258.4087910085277,
+   "C3_hi": 8476.078279672265,
+   "surveillance_capture_fraction": 0.35765359391659896,
+   "scf_lo": 0.22604801296014787,
+   "scf_hi": 0.8483872938197896
+  },
+  {
+   "spec": "S9_excl2022",
+   "C3_model_based_attributable": 18703.35090320884,
+   "C3_lo": 13605.251971002097,
+   "C3_hi": 24074.437323874066,
+   "surveillance_capture_fraction": 0.35886617508996504,
+   "scf_lo": 0.27880199537434275,
+   "scf_hi": 0.4933389640299407
+  }
+ ]
+}
