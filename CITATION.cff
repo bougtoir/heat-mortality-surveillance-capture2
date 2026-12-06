@@ -5,5 +5,5 @@ type: software
 authors:
   - family-names: Onishi
     given-names: Tatsuki
-repository-code: "https://github.com/bougtoir/heat-mortality-surveillance-capture"
+repository-code: "https://github.com/bougtoir/heat-mortality-surveillance-capture2"
 keywords: [heat, mortality, surveillance, death certificates, ICD-10, CDC WONDER, gridMET]

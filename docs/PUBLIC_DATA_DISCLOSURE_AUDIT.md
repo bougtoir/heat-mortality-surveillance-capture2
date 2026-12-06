@@ -1,6 +1,6 @@
 # Public data disclosure audit
 
-Scope: every file that could go to the public mirror `bougtoir/heat-mortality-surveillance-capture`.
+Scope: every file that could go to the public mirror `bougtoir/heat-mortality-surveillance-capture2`.
 This audit changes no count, model result, gate criterion or verdict.
 
 ## Rules applied
